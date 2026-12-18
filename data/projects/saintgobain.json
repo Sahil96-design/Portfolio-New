@@ -1,0 +1,773 @@
+{
+ "slug": "saintgobain",
+ "title": "Sahil Islam",
+ "source": "saintgobain.html",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Redesigning the B2C website to improve usability, Visibility, and engagement"
+  },
+  {
+   "type": "paragraph",
+   "html": "Saint-Gobain India wanted to expand its presence in the B2C interior segment, helping homeowners, interior designers, architects, and builders understand the possibilities of glass in residential spaces."
+  },
+  {
+   "type": "paragraph",
+   "html": "The existing website, however, was not serving this audience well — navigation was confusing, content was scattered, and the visual experience did not feel inspiring or premium enough for interior-focused users."
+  },
+  {
+   "type": "paragraph",
+   "html": "I worked on redesigning key website pages with a focus on usability, clarity, and visual storytelling, while aligning with Saint-Gobain’s brand identity and business goals."
+  },
+  {
+   "type": "image",
+   "original": "https://framerusercontent.com/images/1PwII8EDWoFet5tiBpN5vnWpFA.png?width=1920&height=1080",
+   "alt": "",
+   "width": 960,
+   "height": 540,
+   "src": "images/projects/saintgobain/1PwII8EDWoFet5tiBpN5vnWpFA.png"
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Saint Gobain"
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "paragraph",
+      "strong": true,
+      "html": "Role"
+     },
+     {
+      "type": "paragraph",
+      "strong": true,
+      "html": "User Research, User Interviews, Prototyping, Experience Design"
+     }
+    ],
+    [
+     {
+      "type": "paragraph",
+      "strong": true,
+      "html": "Time"
+     },
+     {
+      "type": "paragraph",
+      "strong": true,
+      "html": "4 months, September 2022 - December 2022"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "paragraph",
+      "strong": true,
+      "html": "Tools"
+     },
+     {
+      "type": "paragraph",
+      "strong": true,
+      "html": "Figma"
+     }
+    ],
+    [
+     {
+      "type": "paragraph",
+      "strong": true,
+      "html": "Team Mates"
+     },
+     {
+      "type": "paragraph",
+      "strong": true,
+      "html": "<a href=\"https://www.linkedin.com/in/eva-barth-2001a8243/\">Iram Khaleel, Nikhita Suzanne, Shrinidhi Suresh</a>"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "My role"
+  },
+  {
+   "type": "paragraph",
+   "html": "I was responsible for:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Redesigning key website pages for better usability and clarity",
+    "Creating mobile-responsive layouts",
+    "Improving visual hierarchy and content structure",
+    "Designing: Get Inspired page, Homepressions page (360 visualization), Product description pages, Search and menu exploration experience, Project showcase pages.",
+    "Developing a visual design system including: Colors, Typography, Icons, CTA styles, Component consistency"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "I collaborated with the UX team to understand user journeys, but my primary contribution was in translating insights into clean, usable, and aesthetic UI solutions."
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "heading",
+      "level": 1,
+      "html": "Challenge"
+     }
+    ],
+    [
+     {
+      "type": "heading",
+      "level": 2,
+      "html": "Product Perspective"
+     }
+    ],
+    [
+     {
+      "type": "paragraph",
+      "html": "Saint-Gobain wanted to shift from a primarily B2B brand to also attract B2C interior consumers, but the website was built more for technical audiences than homeowners and designers."
+     },
+     {
+      "type": "paragraph",
+      "strong": true,
+      "html": "Key business challenges included:"
+     },
+     {
+      "type": "list",
+      "ordered": false,
+      "items": [
+       "Educating users about glass as a replacement for wood, laminates, MDF, and paint",
+       "Making glass feel trendy, premium, and aspirational",
+       "Increasing enquiries from both large builders (DLF, Sobha, Aditya Birla, Brigade) and small fabricators",
+       "Improving organic SEO traffic and reducing bounce rate"
+      ]
+     }
+    ],
+    [
+     {
+      "type": "heading",
+      "level": 2,
+      "html": "UX Perspective"
+     }
+    ],
+    [
+     {
+      "type": "paragraph",
+      "html": "From a usability perspective, users were facing:"
+     },
+     {
+      "type": "list",
+      "ordered": false,
+      "items": [
+       "Confusing navigation",
+       "High cognitive load",
+       "Slow page load times",
+       "Poor findability of products and applications",
+       "Inconsistent product pages",
+       "Lack of visual storytelling",
+       "Difficulty finding contact points",
+       "Limited interactive or visual tools"
+      ]
+     },
+     {
+      "type": "paragraph",
+      "html": "Many users felt excited about glass but lost on the website, unable to understand what to do next."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Design Principle and key insights"
+  },
+  {
+   "type": "paragraph",
+   "html": "From user journeys, SWOT analysis, and competitive analysis, key insights were:"
+  },
+  {
+   "type": "paragraph",
+   "html": "What users were doing:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Browsing reviews and testimonials",
+    "Searching for fabricators",
+    "Looking for durable, sustainable materials",
+    "Comparing products",
+    "Viewing project galleries"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "strong": true,
+   "html": "Major pain points:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Landing on the wrong Saint-Gobain website due to poor SEO",
+    "Confusing technical buzzwords",
+    "Feeling overwhelmed by too many products",
+    "Unintuitive navigation",
+    "Lack of tangibility (no 3D/visual tools)",
+    "Slow site performance",
+    "Hard-to-find contact points"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "strong": true,
+   "html": "Key opportunities identified:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Add breadcrumbs for better navigation",
+    "Use more visualizers (360 views, room previews)",
+    "Create project showcases for credibility",
+    "Add filters for residential vs commercial use",
+    "Improve search and product comparison",
+    "Add FAQs, brochures, and blogs",
+    "Show product availability upfront",
+    "Improve content structure"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Estimation"
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "row",
+         "columns": [
+          [
+           {
+            "type": "heading",
+            "level": 1,
+            "html": "30"
+           }
+          ],
+          [
+           {
+            "type": "heading",
+            "level": 1,
+            "html": "%"
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        {
+         "type": "heading",
+         "level": 3,
+         "html": "increase in organic"
+        },
+        {
+         "type": "heading",
+         "level": 3,
+         "html": "enquiries"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "row",
+         "columns": [
+          [
+           {
+            "type": "heading",
+            "level": 1,
+            "html": "20"
+           }
+          ],
+          [
+           {
+            "type": "heading",
+            "level": 1,
+            "html": "%"
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        {
+         "type": "heading",
+         "level": 3,
+         "html": "increase in"
+        },
+        {
+         "type": "heading",
+         "level": 3,
+         "html": "conversion rate"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "row",
+         "columns": [
+          [
+           {
+            "type": "heading",
+            "level": 1,
+            "html": "25"
+           }
+          ],
+          [
+           {
+            "type": "heading",
+            "level": 1,
+            "html": "%"
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        {
+         "type": "heading",
+         "level": 3,
+         "html": "Increase"
+        },
+        {
+         "type": "heading",
+         "level": 3,
+         "html": "EBITDA"
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "heading",
+      "level": 1,
+      "html": "Goals"
+     }
+    ],
+    [
+     {
+      "type": "heading",
+      "level": 2,
+      "html": "Business Goals"
+     }
+    ],
+    [
+     {
+      "type": "paragraph",
+      "strong": true,
+      "html": "Short-term goals:"
+     },
+     {
+      "type": "list",
+      "ordered": false,
+      "items": [
+       "Increase goal completion rate",
+       "Improve engagement and discoverability",
+       "Drive more organic SEO traffic",
+       "Increase social media interaction",
+       "Raise awareness of glass applications in interiors"
+      ]
+     },
+     {
+      "type": "paragraph",
+      "strong": true,
+      "html": "Long-term goals:"
+     },
+     {
+      "type": "list",
+      "ordered": false,
+      "items": [
+       "Build a community of brand advocates (interior designers, architects)",
+       "Position glass as the “go-to material” for interiors",
+       "Promote sustainability and green building"
+      ]
+     }
+    ],
+    [
+     {
+      "type": "heading",
+      "level": 2,
+      "html": "User Goals"
+     }
+    ],
+    [
+     {
+      "type": "paragraph",
+      "html": "Users (homeowners, designers, builders) wanted to:"
+     },
+     {
+      "type": "list",
+      "ordered": false,
+      "items": [
+       "Understand glass applications easily",
+       "See real-life examples of glass in homes",
+       "Compare products visually",
+       "Find trusted fabricators and retailers",
+       "Download brochures",
+       "Get in touch with Saint-Gobain representatives easily"
+      ]
+     },
+     {
+      "type": "paragraph",
+      "strong": true,
+      "html": "Core Job to Be Done:"
+     },
+     {
+      "type": "paragraph",
+      "html": "“Help me understand how glass can work in my space and guide me toward the right product or expert.”"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "heading",
+      "level": 1,
+      "html": "Design Process"
+     }
+    ],
+    [
+     {
+      "type": "heading",
+      "level": 2,
+      "html": "Understanding the system"
+     }
+    ],
+    [
+     {
+      "type": "list",
+      "ordered": false,
+      "items": [
+       "Vision and target audience"
+      ]
+     },
+     {
+      "type": "list",
+      "ordered": false,
+      "items": [
+       "User journeys",
+       "SWOT analysis",
+       "Competitive websites (AIS, Guardian Glass, Benjamin Moore, Asian Paints)",
+       "Information architecture of Saint-Gobain"
+      ]
+     }
+    ],
+    [
+     {
+      "type": "heading",
+      "level": 2,
+      "html": "Wireframes → High-Fidelity UI"
+     }
+    ],
+    [
+     {
+      "type": "paragraph",
+      "html": "I collaborated with UX team and  created wireframes focusing on:"
+     },
+     {
+      "type": "list",
+      "ordered": false,
+      "items": [
+       "Clear visual hierarchy",
+       "Better navigation",
+       "Reduced cognitive load",
+       "More engaging layouts"
+      ]
+     }
+    ],
+    [
+     {
+      "type": "heading",
+      "level": 2,
+      "html": "Logo &amp; Visual Identity"
+     }
+    ],
+    [
+     {
+      "type": "paragraph",
+      "html": "I defined:"
+     },
+     {
+      "type": "paragraph",
+      "html": "<strong>Colors</strong>"
+     },
+     {
+      "type": "list",
+      "ordered": false,
+      "items": [
+       "Primary: #15418B",
+       "Background: White + Light grey",
+       "CTA gradients for primary and microsite actions<br>"
+      ]
+     },
+     {
+      "type": "paragraph",
+      "html": "<strong>Typography</strong>"
+     },
+     {
+      "type": "list",
+      "ordered": false,
+      "items": [
+       "Responsive sizes for headers, subheaders, and body text<br>"
+      ]
+     },
+     {
+      "type": "paragraph",
+      "html": "<strong>Iconography &amp; Visual Cues</strong>"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "image",
+   "original": "https://framerusercontent.com/images/XxDI5GEsrB0XZQsISAhdySoX7s.png?width=1920&height=1376",
+   "alt": "",
+   "width": 960,
+   "height": 688,
+   "src": "images/projects/saintgobain/XxDI5GEsrB0XZQsISAhdySoX7s.png"
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Final UI Screens"
+  },
+  {
+   "type": "paragraph",
+   "html": "These are the final uI screens which I worked on, which was presented to the client and approved by them. I have focused on creating simple, minimalist and aesthetic design to convey the thought process behind the design."
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    "Get Inspired Page"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "These Screen is created to help users find glass Inspirations for their interiors, whether it’s needed for home, office space, residential complex, hotels and resorts, etc."
+  },
+  {
+   "type": "video",
+   "src": "videos/projects/saintgobain/8dph81aifKhLOBqcHUC6q9Ksdg.mp4",
+   "autoplay": true,
+   "loop": true,
+   "muted": true,
+   "original": "https://framerusercontent.com/assets/8dph81aifKhLOBqcHUC6q9Ksdg.mp4"
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "list",
+      "ordered": true,
+      "items": [
+       "Product Description Page"
+      ]
+     }
+    ],
+    [
+     {
+      "type": "paragraph",
+      "html": "This screen shows all the details regarding the product features Including Visualise the glass,"
+     },
+     {
+      "type": "paragraph",
+      "html": "glass characteristics, glass Analysation and related products."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "video",
+   "src": "videos/projects/saintgobain/i68BezGE8YlTHzcBZCgiQuIrHqg.mp4",
+   "autoplay": true,
+   "loop": true,
+   "muted": true,
+   "original": "https://framerusercontent.com/assets/i68BezGE8YlTHzcBZCgiQuIrHqg.mp4"
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "list",
+      "ordered": true,
+      "items": [
+       "Homepression Page"
+      ]
+     }
+    ],
+    [
+     {
+      "type": "paragraph",
+      "html": "This screen shows products related to home, it give us idea about how the product will look at a  homely settings and visualise it at a 360 degree view ."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "video",
+      "src": "videos/projects/saintgobain/i5Qo7pzRxbDQiEwzFKxGwjBF3Q.mp4",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "original": "https://framerusercontent.com/assets/i5Qo7pzRxbDQiEwzFKxGwjBF3Q.mp4"
+     }
+    ],
+    [
+     {
+      "type": "video",
+      "src": "videos/projects/saintgobain/BRfW2vU6DJiW16N2tleTyy840Q.mp4",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "original": "https://framerusercontent.com/assets/BRfW2vU6DJiW16N2tleTyy840Q.mp4"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    "Project Description page"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Project description page showcase a project which has used saint gobain glasses in their buildings, this page shows all the detail regarding the project, what kind of glass and gallery of images to showcase the product."
+  },
+  {
+   "type": "image",
+   "original": "https://framerusercontent.com/images/gekNw8SwadAprw8pSZgy1ZdP6gQ.png?width=1920&height=1080",
+   "alt": "",
+   "width": 960,
+   "height": 540,
+   "src": "images/projects/saintgobain/gekNw8SwadAprw8pSZgy1ZdP6gQ.png"
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "list",
+      "ordered": true,
+      "items": [
+       "Search and Menu Page"
+      ]
+     }
+    ],
+    [
+     {
+      "type": "paragraph",
+      "html": "This section focus was to make exploration throughout the website  easier and convenient, even if we are not able to find any product, the website would still continue suggesting other products, application, projects, etc."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "image",
+   "original": "https://framerusercontent.com/images/QaDrdZ2sKP9nufi2LKxjHuyxv8.png?width=1920&height=1080",
+   "alt": "",
+   "width": 960,
+   "height": 540,
+   "src": "images/projects/saintgobain/QaDrdZ2sKP9nufi2LKxjHuyxv8.png"
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Next Steps"
+  },
+  {
+   "type": "paragraph",
+   "html": "Although the project was still in development, Saint-Gobain estimated:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Increased enquiries from major construction firms",
+    "Better engagement from small vendors and fabricators",
+    "Improved navigation leading to higher conversion",
+    "Future enhancements were expected to include:",
+    "More visualizers",
+    "Better filters",
+    "Stronger SEO",
+    "More personalized experiences",
+    "More project showcases"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Reflection"
+  },
+  {
+   "type": "paragraph",
+   "html": "Working on Saint-Gobain taught me that redesigning for usability is not just about aesthetics — it is about guiding user behavior, reducing confusion, and building trust."
+  },
+  {
+   "type": "paragraph",
+   "html": "I learned how critical clear information architecture is for complex product websites, especially in construction and materials industries."
+  },
+  {
+   "type": "paragraph",
+   "html": "The project also showed me the power of visual storytelling — how images, 360 views, and real-life projects can make technical products feel accessible and inspiring."
+  },
+  {
+   "type": "paragraph",
+   "html": "Most importantly, I understood how design can directly impact business outcomes like enquiries, retention, and brand perception."
+  }
+ ]
+}

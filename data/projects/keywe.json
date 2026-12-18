@@ -1,0 +1,269 @@
+{
+ "slug": "keywe",
+ "title": "Sahil Islam",
+ "source": "keywe.html",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Designing a playful approach to key storage."
+  },
+  {
+   "type": "image",
+   "original": "https://framerusercontent.com/images/0Rf0EV9PiPZaPLkGIs6fTBIHTp4.png?scale-down-to=2048&width=3840&height=2160",
+   "alt": "",
+   "width": 959,
+   "height": 539,
+   "src": "images/projects/keywe/0Rf0EV9PiPZaPLkGIs6fTBIHTp4.png"
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "heading",
+      "level": 1,
+      "html": "KeyWe"
+     }
+    ],
+    [
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Role"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Physical Prototyping, Woodwork"
+        }
+       ],
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Course"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Prototyping as A Process, 1 Week,"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Jan 2025"
+        }
+       ]
+      ]
+     },
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Tools"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Woodwork Lab tools"
+        }
+       ],
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Teammates"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "<a href=\"https://www.linkedin.com/in/alecd/\">Alec Davis</a>, <a href=\"https://www.linkedin.com/in/jillanerishah/\">Jill Aneri Shah</a>"
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "type": "embed",
+   "provider": "vimeo",
+   "src": "https://player.vimeo.com/video/1068766859?autopause=0&app_id=122963"
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "What is KeyWe?"
+  },
+  {
+   "type": "paragraph",
+   "html": "KeyWe Was A One-Week Project in Prototyping-As-a-process design course led by <a href=\"https://www.linkedin.com/in/chavarria-jose/\">Jose Chavarría</a> and <a href=\"https://www.linkedin.com/in/ubaldo-andrea-desiato/\">Ubaldo Andrea Desiato</a>. is a skittish key holder designed to encourage moments of calm upon leaving and returning home. Shaped like charming bird-like creatures, KeyWe adds a pop of color and personality that would look adorable in any entryway. Don’t scare them though! If the user is too loud or approaches super quickly the “beaks” will retract, dropping the keys to the floor. They’ll return in a few seconds, giving the user a chance to breathe and try again, and will wiggle a thank you of approval when the keys are placed gently."
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/bMJWEawaJxQz4K718o8O29BPrB0.jpg?scale-down-to=2048&width=4096&height=3072",
+      "alt": "",
+      "width": 464,
+      "height": 348,
+      "src": "images/projects/keywe/bMJWEawaJxQz4K718o8O29BPrB0.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "Initial low fi prototype displayed to our instructors, we made this initial prototype in 2 hours."
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/kjW0Qgs7sl6klk60zEo5MLdx6f4.jpg?scale-down-to=2048&width=3076&height=4096",
+      "alt": "",
+      "width": 464,
+      "height": 617,
+      "src": "images/projects/keywe/kjW0Qgs7sl6klk60zEo5MLdx6f4.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "Low-fi Prototype testing to understand how our prototype should work."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Design Principle"
+  },
+  {
+   "type": "paragraph",
+   "html": "This project explores how everyday objects can subtly influence daily behaviours. Inspired by the gentle approach necessary when approaching an easily startled creature, KeyWe features a retractable key hook “beak”  that reacts to sound and movement. If startled, the hook retracts, preventing the user from hanging or retrieving their keys. This encourages a slower, more mindful interaction, transforming a routine action into a moment of calm."
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/jVGLLENt0RywD5GBcDmlwIStvYQ.png?scale-down-to=2048&width=3840&height=2160",
+      "alt": "",
+      "width": 464,
+      "height": 261,
+      "src": "images/projects/keywe/jVGLLENt0RywD5GBcDmlwIStvYQ.png"
+     },
+     {
+      "type": "paragraph",
+      "html": "Ideation and sketching on how our prototype should look."
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/uFsZ9vUqPbOxWYxzR7L35P36A.png?scale-down-to=2048&width=3840&height=2160",
+      "alt": "",
+      "width": 464,
+      "height": 261,
+      "src": "images/projects/keywe/uFsZ9vUqPbOxWYxzR7L35P36A.png"
+     },
+     {
+      "type": "paragraph",
+      "html": "These were our mid-fi prototype where we explored different materials."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Prototyping"
+  },
+  {
+   "type": "paragraph",
+   "html": "KeyWe was developed through rapid prototyping and bodystorming, embracing iteration and experimentation to refine the interaction. Instead of relying on theoretical discussions, the team built and tested numerous physical models, learning through playful trial and error. By keeping the process hands-on, they uncovered valuable insights about engagement, frustration, and the joy of designing for behaviour."
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "video",
+      "src": "videos/projects/keywe/umcJzkccdZZr2KuhZQkxAFnn0mY.mp4",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "original": "https://framerusercontent.com/assets/umcJzkccdZZr2KuhZQkxAFnn0mY.mp4"
+     },
+     {
+      "type": "paragraph",
+      "html": "We used miter saw to create the shape of our birds and cut into our desired shaped."
+     }
+    ],
+    [
+     {
+      "type": "video",
+      "src": "videos/projects/keywe/z4fkeQKa9V4YjrtXIKFUC3PyH8g.mp4",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "original": "https://framerusercontent.com/assets/z4fkeQKa9V4YjrtXIKFUC3PyH8g.mp4"
+     },
+     {
+      "type": "paragraph",
+      "html": "We found a hack to trim the woodenbeak using a drilling machine where we attached the beak to the drilling machine and trimmed it using a Chisel"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "video",
+   "src": "videos/projects/keywe/GRMHHHLQktsijQJwxH4aNY6muw.mp4",
+   "autoplay": true,
+   "loop": true,
+   "muted": true,
+   "original": "https://framerusercontent.com/assets/GRMHHHLQktsijQJwxH4aNY6muw.mp4"
+  },
+  {
+   "type": "paragraph",
+   "html": "testing session with one of our classmates."
+  },
+  {
+   "type": "paragraph",
+   "html": "KeyWe is a reminder that even the simplest daily routines can be reimagined with a touch of playfulness and charm."
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/IcveUgiVuv7bvJ9wH4F99liUMzM.jpg?scale-down-to=2048&width=4096&height=3072",
+      "alt": "",
+      "width": 464,
+      "height": 348,
+      "src": "images/projects/keywe/IcveUgiVuv7bvJ9wH4F99liUMzM.jpg"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/AF3LIZKxeQaJ9NoZKNEg1hNGp0.png?scale-down-to=2048&width=3840&height=2160",
+      "alt": "",
+      "width": 464,
+      "height": 261,
+      "src": "images/projects/keywe/AF3LIZKxeQaJ9NoZKNEg1hNGp0.png"
+     }
+    ]
+   ]
+  }
+ ]
+}

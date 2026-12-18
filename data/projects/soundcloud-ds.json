@@ -1,0 +1,590 @@
+{
+ "slug": "soundcloud-ds",
+ "title": "Sahil Islam",
+ "source": "soundcloud-ds.html",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Creating a design system to streamline SoundCloud’s product experience at scale."
+  },
+  {
+   "type": "paragraph",
+   "html": "SoundCloud is one of the largest music streaming services in the world which enables its users to upload, promote, and share audio. As a conceptual project, I decided to work on and create a design system for soundcloud for the betterment of my skills as well as it would help me understand the product better and would help me create a systematic and consistent product."
+  },
+  {
+   "type": "paragraph",
+   "html": "The design system was created for the existing Soundcloud app keeping in mind with changes in the components and design so as to create a standardised and consistent UI elements for and adding new features and elements."
+  },
+  {
+   "type": "image",
+   "original": "https://framerusercontent.com/images/7iEpLwscCox0EN3UJ6B4cb5csw.png?width=1920&height=1080",
+   "alt": "",
+   "width": 960,
+   "height": 540,
+   "src": "images/projects/soundcloud-ds/7iEpLwscCox0EN3UJ6B4cb5csw.png"
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "heading",
+      "level": 1,
+      "html": "SoundCloud Design System"
+     }
+    ],
+    [
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Role"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Prototyping, UI Design, Design System"
+        }
+       ],
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Timing"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "1 Month, March 2024 - April 2024"
+        }
+       ]
+      ]
+     },
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Tools"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Figma"
+        }
+       ],
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Team"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "<a href=\"https://www.linkedin.com/in/charlesgedeon/\">Solo</a>"
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "StyleGuide"
+  },
+  {
+   "type": "paragraph",
+   "html": "Simple base elements like bold colours &amp; typography are the foundation of the entire system which is built upon."
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "heading",
+      "level": 1,
+      "html": "Typography"
+     },
+     {
+      "type": "heading",
+      "level": 2,
+      "html": "Inter"
+     },
+     {
+      "type": "heading",
+      "level": 3,
+      "html": "SoundCloud Design System"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/G2A6EqqHy8rOVQzIrCRVb3LAQ5k.svg?width=128&height=72",
+      "alt": "",
+      "width": 128,
+      "height": 72,
+      "src": "images/projects/soundcloud-ds/G2A6EqqHy8rOVQzIrCRVb3LAQ5k.svg"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "image",
+   "snapshot": 1,
+   "alt": "Paragraphs Pre-Title Font family: Inter Font style: Bold Font size: 14 Line height: 150% Inter Pre-Title Font family: Inter Font style: Medium Font size: 14 Line height: 150% Inter Pre-Title Font family: Inter Font style: Regular Font size: 14 Line height: 150% Inter Pre-Title Font family: Inter Font style: Light Font size: 14 Line height: 150% Inter Subtitle Subtitle Font family: Inter Font style: Bold Font size: 24 Line height: 120% Inter Subtitle Font family: Inter Font style: Semibold Font size: 24 Line height: 120% Inter Subtitle Font family: Inter Font style: Medium Font size: 24 Line height: 120% Inter Subtitle Font family: Inter Font style: Regular Font size: 24 Line height: 120% Inter",
+   "width": 1930,
+   "height": 1032,
+   "src": "images/projects/soundcloud-ds/section-01.png"
+  },
+  {
+   "type": "image",
+   "snapshot": 2,
+   "alt": "Titles - Headlines Title H1 Font family: Inter Font style: Bold Font size: 72 Line height: 120% Letter spacing: -2% Inter Title H1 Font family: Inter Font style: Bold Font size: 64 Line height: 120% Letter spacing: -2% Inter Title H1 Font family: Inter Font style: Bold Font size: 48 Line height: 140% Letter spacing: -2% Inter Title H1 Font family: Inter Font style: Bold Font size: 32 Line height: 140% Letter spacing: 0% Inter Title H1 Font family: Inter Font style: Medium Font size: 32 Line height: 140% Letter spacing: 0% Inter",
+   "width": 1924,
+   "height": 1408,
+   "src": "images/projects/soundcloud-ds/section-02.png"
+  },
+  {
+   "type": "image",
+   "snapshot": 3,
+   "alt": "Body text Body Font family: Inter Font style: Bold Font size: 12 Line height: 150% Inter Body Font family: Inter Font style: Medium Font size: 12 Line height: 150% Inter Body Font family: Inter Font style: Regular Font size: 12 Line height: 150% Inter Small text Small text Font family: Inter Font style: Bold Font size: 10 Line height: 150% Inter Small text Font family: Inter Font style: Medium Font size: 10 Line height: 150% Inter Small text Font family: Inter Font style: Regular Font size: 10 Line height: 150% Inter",
+   "width": 1930,
+   "height": 808,
+   "src": "images/projects/soundcloud-ds/section-03.png"
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Grid System"
+  },
+  {
+   "type": "paragraph",
+   "html": "Responsive layout grids for Desktop, Tablet and Mobile are used here to assist us to align page elements based on sequenced columns and rows."
+  },
+  {
+   "type": "image",
+   "snapshot": 4,
+   "alt": "1440x960px",
+   "width": 2880,
+   "height": 1002,
+   "src": "images/projects/soundcloud-ds/section-04.png"
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Spacing System"
+  },
+  {
+   "type": "paragraph",
+   "html": "My preferred method is a 8pt linear scare for elements and 4pt for spacing icons or small text blocks. I have used the 4pt baseline grid for my typography which means the line-heights of the font are divisible by 4. The spacing system allows a product to be more consistent."
+  },
+  {
+   "type": "image",
+   "snapshot": 5,
+   "alt": "4px 8px 12px 16px 24px 32px 40px",
+   "width": 2880,
+   "height": 1118,
+   "src": "images/projects/soundcloud-ds/section-05.png"
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "heading",
+      "level": 1,
+      "html": "Color Palette"
+     },
+     {
+      "type": "heading",
+      "level": 3,
+      "html": "SoundCloud Design System"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/G2A6EqqHy8rOVQzIrCRVb3LAQ5k.svg?width=128&height=72",
+      "alt": "",
+      "width": 128,
+      "height": 72,
+      "src": "images/projects/soundcloud-ds/G2A6EqqHy8rOVQzIrCRVb3LAQ5k.svg"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "html": "Brand"
+  },
+  {
+   "type": "image",
+   "snapshot": 6,
+   "alt": "Pizazz #F46F20 Black #333333",
+   "width": 1830,
+   "height": 688,
+   "src": "images/projects/soundcloud-ds/section-06.png"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "html": "Neutrals"
+  },
+  {
+   "type": "image",
+   "snapshot": 7,
+   "alt": "Text Primary #333333 #5C5C5C #858585 #ADADAD #D6D6D6 #EBEBEB #FFFFFF Subtext #A6A6A6 #B8B8B8 #CACACA #DBDBDB #EDEDED #F6F6F6 #FCFCFC",
+   "width": 1920,
+   "height": 804,
+   "src": "images/projects/soundcloud-ds/section-07.png"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "html": "Background"
+  },
+  {
+   "type": "image",
+   "snapshot": 8,
+   "alt": "Interface #F6F6F6 #FCFCFC #FFFFFF",
+   "width": 1086,
+   "height": 344,
+   "src": "images/projects/soundcloud-ds/section-08.png"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "html": "System"
+  },
+  {
+   "type": "image",
+   "snapshot": 9,
+   "alt": "Primary #F46F20 Success #4BB543 Error #FF3333 Warning #FF9966 Disabled #A6A6A6",
+   "width": 1814,
+   "height": 320,
+   "src": "images/projects/soundcloud-ds/section-09.png"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "html": "Elevation"
+  },
+  {
+   "type": "image",
+   "snapshot": 10,
+   "alt": "Interface Default Active Floating",
+   "width": 1140,
+   "height": 338,
+   "src": "images/projects/soundcloud-ds/section-10.png"
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Icons"
+  },
+  {
+   "type": "paragraph",
+   "html": "I have decided to go ahead with Phosphor Icon family as creating a new icon family requires thoughtful approach so as to fulfill the important principles of iconography i.e. Clarity, Alignment, Brevity, Consistency and Ease to use."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "html": "Phosphor Font Family - Linear, Filled"
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "image",
+         "original": "https://framerusercontent.com/images/26mSYaTcobvfoRqDonkvIPO1NE.png?width=816&height=680",
+         "alt": "",
+         "width": 408,
+         "height": 340,
+         "src": "images/projects/soundcloud-ds/26mSYaTcobvfoRqDonkvIPO1NE.png"
+        }
+       ],
+       [
+        {
+         "type": "image",
+         "original": "https://framerusercontent.com/images/K7RGgDIB6Q4ojQGtZZIAee0v0CA.png?width=816&height=680",
+         "alt": "",
+         "width": 408,
+         "height": 340,
+         "src": "images/projects/soundcloud-ds/K7RGgDIB6Q4ojQGtZZIAee0v0CA.png"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "snapshot": 11,
+      "alt": "16px 20px 24px 32px",
+      "width": 144,
+      "height": 316,
+      "src": "images/projects/soundcloud-ds/section-11.png"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "image",
+   "original": "https://framerusercontent.com/images/oPrbXR7UH3BWwXi0xXBZSFJRtU.png?width=1002&height=674",
+   "alt": "",
+   "width": 501,
+   "height": 337,
+   "src": "images/projects/soundcloud-ds/oPrbXR7UH3BWwXi0xXBZSFJRtU.png"
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Components"
+  },
+  {
+   "type": "paragraph",
+   "html": "Components are simple system created by basic elements. Those elements can be constituted into many forms such as buttons, inputs and cards."
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "heading",
+      "level": 1,
+      "html": "Buttons"
+     },
+     {
+      "type": "heading",
+      "level": 3,
+      "html": "SoundCloud Design System"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/CrpXKlRYd9bVpPeHge6GEdPQU.svg?width=128&height=72",
+      "alt": "",
+      "width": 128,
+      "height": 72,
+      "src": "images/projects/soundcloud-ds/CrpXKlRYd9bVpPeHge6GEdPQU.svg"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "image",
+   "snapshot": 12,
+   "alt": "48px Enabled 32 px 32 px 48px Enabled 32 px 32 px 4 px 48px Enabled 1 px stroke",
+   "width": 2880,
+   "height": 720,
+   "src": "images/projects/soundcloud-ds/section-12.png"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "html": "Default"
+  },
+  {
+   "type": "image",
+   "snapshot": 13,
+   "alt": "Enabled Disabled Hover Pressed Processing Contained Enabled Disabled Hover Pressed Processing Outlined Enabled Disabled Hover Pressed Processing Texted Enabled Disabled Hover Pressed Processing Split Enabled Enabled Hover Pressed Processing",
+   "width": 1920,
+   "height": 998,
+   "src": "images/projects/soundcloud-ds/section-13.png"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "html": "With Icon"
+  },
+  {
+   "type": "image",
+   "snapshot": 14,
+   "alt": "Enabled Disabled Hover Pressed Processing Contained Enabled Disabled Hover Pressed Processing Outlined Enabled Disabled Hover Pressed Processing Texted Enabled Disabled Hover Pressed Processing Split Enabled Disabled Hover Pressed Processing",
+   "width": 1920,
+   "height": 998,
+   "src": "images/projects/soundcloud-ds/section-14.png"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "html": "Icons Only"
+  },
+  {
+   "type": "image",
+   "snapshot": 15,
+   "alt": "Enabled Disabled Hover Pressed Processing Contained Outlined Texted Split",
+   "width": 1920,
+   "height": 998,
+   "src": "images/projects/soundcloud-ds/section-15.png"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "html": "Controls"
+  },
+  {
+   "type": "image",
+   "snapshot": 16,
+   "alt": "Checkbox Unselected Selected Indeterminate Inactive Unselected Inactive Selected Inactive Indeterminate Radio Unselected Selected Inactive Selected Inactive Unselected",
+   "width": 1920,
+   "height": 832,
+   "src": "images/projects/soundcloud-ds/section-16.png"
+  },
+  {
+   "type": "image",
+   "snapshot": 17,
+   "alt": "Switch Inactive Active Inactive Disabled Active Disabled Tags Primary Success Error Warning Disabled",
+   "width": 1920,
+   "height": 832,
+   "src": "images/projects/soundcloud-ds/section-17.png"
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "heading",
+      "level": 1,
+      "html": "Inputs"
+     },
+     {
+      "type": "heading",
+      "level": 3,
+      "html": "SoundCloud Design System"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/CrpXKlRYd9bVpPeHge6GEdPQU.svg?width=128&height=72",
+      "alt": "",
+      "width": 128,
+      "height": 72,
+      "src": "images/projects/soundcloud-ds/CrpXKlRYd9bVpPeHge6GEdPQU.svg"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "image",
+   "original": "https://framerusercontent.com/images/AVgKCiVSVwW51mX21WjNwgu4.png?width=1939&height=1793",
+   "alt": "",
+   "width": 969,
+   "height": 896,
+   "src": "images/projects/soundcloud-ds/AVgKCiVSVwW51mX21WjNwgu4.png"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "html": "Search bar and message"
+  },
+  {
+   "type": "image",
+   "snapshot": 18,
+   "alt": "Search Search Search Search Search This is the description area Search This is an error message Error Success Disabled Warning",
+   "width": 1920,
+   "height": 336,
+   "src": "images/projects/soundcloud-ds/section-18.png"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "html": "Navigation"
+  },
+  {
+   "type": "image",
+   "snapshot": 19,
+   "alt": "Pagination 1 2 3 95 96 97 1 2 3 95 96 97 1 2 3 32 95 96 97 Slider Navigation buttons Tab bars Selected Item Item Item Item Item",
+   "width": 1920,
+   "height": 382,
+   "src": "images/projects/soundcloud-ds/section-19.png"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "html": "Side Bar"
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/UQO8EOWPJUG2Z047AdflCmEnsQk.png?width=582&height=1488",
+      "alt": "",
+      "width": 291,
+      "height": 744,
+      "src": "images/projects/soundcloud-ds/UQO8EOWPJUG2Z047AdflCmEnsQk.png"
+     }
+    ],
+    [
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "image",
+         "original": "https://framerusercontent.com/images/mnSP66zmpRgig3DMU758ZLtXzzU.png?width=392&height=1338",
+         "alt": "",
+         "width": 196,
+         "height": 669,
+         "src": "images/projects/soundcloud-ds/mnSP66zmpRgig3DMU758ZLtXzzU.png"
+        }
+       ],
+       [
+        {
+         "type": "image",
+         "original": "https://framerusercontent.com/images/2DO8jUtm7WHMmRETpC3cyuxkk.png?width=392&height=1338",
+         "alt": "",
+         "width": 196,
+         "height": 669,
+         "src": "images/projects/soundcloud-ds/2DO8jUtm7WHMmRETpC3cyuxkk.png"
+        }
+       ],
+       [
+        {
+         "type": "image",
+         "original": "https://framerusercontent.com/images/cghvS5qVC14xJWCVsIBnTcj0NhA.png?width=392&height=1338",
+         "alt": "",
+         "width": 196,
+         "height": 669,
+         "src": "images/projects/soundcloud-ds/cghvS5qVC14xJWCVsIBnTcj0NhA.png"
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "html": "Upload"
+  },
+  {
+   "type": "image",
+   "snapshot": 20,
+   "alt": "Drop area Drag and drop your tracks FLAC, WAV, ALAC, or AIFF for highest audio quality. Max file size: 25MB Wrong file format. Please try again. FLAC, WAV, ALAC, or AIFF for highest audio quality. Max file size: 25MB Uploading progress Uploading... CSVB_129_humble_beginnings.mp3 10.2MB Uploading... 3 of 25 tracks 156MB Uploaded file view CSVB_129_humble_beginnings.mp3 10.2MB CSVB_129_humble_beginnings.mp3 10.2MB CSVB_129_humble_beginnings.mp3 10.2MB File size is more than 25MB. Uploading progress",
+   "width": 1920,
+   "height": 1050,
+   "src": "images/projects/soundcloud-ds/section-20.png"
+  }
+ ]
+}

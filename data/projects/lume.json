@@ -1,0 +1,269 @@
+{
+ "slug": "lume",
+ "title": "Sahil Islam",
+ "source": "lume.html",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Designing a system to expand awareness and enhance safety."
+  },
+  {
+   "type": "image",
+   "original": "https://framerusercontent.com/images/VYPld8HnRG8dxlxtHPQwlxHNfA.jpg?width=2000&height=1500",
+   "alt": "",
+   "width": 960,
+   "height": 720,
+   "src": "images/projects/lume/VYPld8HnRG8dxlxtHPQwlxHNfA.jpg"
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "heading",
+      "level": 1,
+      "html": "Lume"
+     }
+    ],
+    [
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Role"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Augmented Reality, Physical Prototyping, Experience Design"
+        }
+       ],
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Course"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Spatial Computing,"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "2 Weeks, Feb 2025"
+        }
+       ]
+      ]
+     },
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Tools"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Unity 3D, Blender, Arduino"
+        }
+       ],
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Team Mates"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "<a href=\"https://www.linkedin.com/in/florsignol/\">Felix Lorsignol</a>, <a href=\"https://www.linkedin.com/in/hun-han-420954261/\">Hun Han</a>, <a href=\"https://www.linkedin.com/in/waynewkim/\">Wayne Kim</a>"
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "type": "embed",
+   "provider": "vimeo",
+   "src": "https://player.vimeo.com/video/1068857422?autopause=0&app_id=122963"
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "What is Lume?"
+  },
+  {
+   "type": "paragraph",
+   "html": "Lume was a Two-Week Project in Spatial Computing Course Led By <a href=\"https://www.linkedin.com/in/davidloringrose/\">David Rose</a> and <a href=\"https://www.linkedin.com/in/riacosta/\">Ricardo Acosta</a>. It is an AR system designed for motorcycle helmets that helps riders stay safe by detecting cars in their blind spots. It was developed as part of a VR simulation in Unity to recreate real road situations and demonstrate how the system would work in real-time."
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/oSEQudYvr41Kbzqg4bd9LnMp88.jpg?scale-down-to=2048&width=3072&height=4096",
+      "alt": "",
+      "width": 463,
+      "height": 618,
+      "src": "images/projects/lume/oSEQudYvr41Kbzqg4bd9LnMp88.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "Initial exploration with a projection on an Acrylic Glass"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/tjl5tY07uMFAK3Q7ohIQbRboZyg.jpg?scale-down-to=2048&width=3072&height=4096",
+      "alt": "",
+      "width": 463,
+      "height": 618,
+      "src": "images/projects/lume/tjl5tY07uMFAK3Q7ohIQbRboZyg.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "Simulating a real life bike Experience"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Design Experience"
+  },
+  {
+   "type": "paragraph",
+   "html": "Lume improves the rider’s awareness of their surroundings—especially in hard-to-see areas—by displaying visual alerts inside the helmet when a vehicle enters the blind spot. The system also shows key ride information like speed and fuel level, all within the rider’s line of sight, so there's no need to look away from the road."
+  },
+  {
+   "type": "paragraph",
+   "html": "To make the experience more immersive and interactive, we also built a physical bike handle using Arduino, which allowed users to navigate the AR space more naturally during the simulation. This added a tangible layer of control and made the experience feel closer to real-life riding."
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "video",
+      "src": "videos/projects/lume/z3CN2XXvtNWqRaoUn3enmsN7GM.mp4",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "original": "https://framerusercontent.com/assets/z3CN2XXvtNWqRaoUn3enmsN7GM.mp4"
+     },
+     {
+      "type": "paragraph",
+      "html": "The Nature Road track made in Blender"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/zH4BdrNzpIhUNQyRarZODQDVghQ.jpg?scale-down-to=2048&width=3072&height=4096",
+      "alt": "",
+      "width": 463,
+      "height": 618,
+      "src": "images/projects/lume/zH4BdrNzpIhUNQyRarZODQDVghQ.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "Creating Blind spot animation in Unity"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/GXuBerD1dfKI2XN0RUrO9FLtAIM.jpg?scale-down-to=2048&width=4032&height=3024",
+      "alt": "",
+      "width": 464,
+      "height": 348,
+      "src": "images/projects/lume/GXuBerD1dfKI2XN0RUrO9FLtAIM.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "A physical Bike Handle connected with an Arduino"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/bgzZCNROAd6raOcH0tOFS7IEss.png?scale-down-to=2048&width=6667&height=3651",
+      "alt": "",
+      "width": 464,
+      "height": 254,
+      "src": "images/projects/lume/bgzZCNROAd6raOcH0tOFS7IEss.png"
+     },
+     {
+      "type": "paragraph",
+      "html": "The Whole Model of our Lume Prototype."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Key Learnings"
+  },
+  {
+   "type": "paragraph",
+   "html": "Working on Lume taught us how to design AR elements that feel intuitive and supportive in motion-heavy environments. We learned how to use Unity to create responsive, real-time feedback and how to present critical ride data without overwhelming or distracting the user."
+  },
+  {
+   "type": "paragraph",
+   "html": "Building the Arduino-based bike handle also gave us hands-on experience in integrating hardware with spatial computing, pushing us to think about physical interaction in virtual environments."
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/bTBufJHugxyTuqkVO1yPwcSZRwQ.jpg?scale-down-to=2048&width=4032&height=3024",
+      "alt": "",
+      "width": 464,
+      "height": 348,
+      "src": "images/projects/lume/bTBufJHugxyTuqkVO1yPwcSZRwQ.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "I am working on the blind spot detection while MY teammate, Felix is testing the handle movement in an AR Simulated Environment."
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/OmFwoHw4dc3x9zxDQWmNYdyxtU.png?width=1739&height=1080",
+      "alt": "",
+      "width": 464,
+      "height": 288,
+      "src": "images/projects/lume/OmFwoHw4dc3x9zxDQWmNYdyxtU.png"
+     },
+     {
+      "type": "paragraph",
+      "html": "Wayne, our teammate is testing the final Prototype in the Augmented Reality Space Which was Created In Blender."
+     }
+    ]
+   ]
+  }
+ ]
+}

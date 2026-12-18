@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sahil Islam — Digital Product &amp; Interaction Designer</title>
+  <meta name="description" content="Sahil Islam is a Digital Product & Interaction Designer crafting ideas with pixels, play, and personality. Based in Bengaluru, open to relocate.">
+  <meta name="theme-color" content="#F4EDE1">
+  <meta property="og:title" content="Sahil Islam — Digital Product & Interaction Designer">
+  <meta property="og:description" content="Crafting ideas with pixels, play, and personality.">
+  <meta property="og:image" content="https://framerusercontent.com/images/sFfP9oiHWz2SBJf9FqZ3la8wo.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317171A'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-weight='700' font-size='26' text-anchor='middle' fill='%23F4EDE1'%3ESI%3C/text%3E%3C/svg%3E">
+
+  <!-- Mark that JS is running, and whether the visitor prefers reduced motion (before first paint). -->
+  <script>
+    document.documentElement.classList.add('js');
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('reduced-motion');
+  </script>
+
+  <link rel="preload" href="fonts/clash-display-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/switzer-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://framerusercontent.com" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.31/dist/lenis.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ 1. STICKY HEADER ============ -->
+  <header class="site-header" data-header>
+    <a class="brand" href="#top" aria-label="Sahil Islam — back to top">
+      <!-- Sahil's "SI" monogram from the original site: Fondamento S and I drawn as paths (no font loaded) -->
+      <svg class="brand-mark" viewBox="0.34 5.82 30.23 30.92" aria-hidden="true" focusable="false"><path class="brand-s" d="M12.33 10.39Q12.86 9.86 12.86 9.61Q12.86 9.37 12.63 9.2Q12.41 9.03 12.05 8.9Q11.7 8.78 11.27 8.69Q10.84 8.61 10.44 8.56Q9.62 8.47 9.05 8.47Q8.48 8.47 7.74 8.57Q7 8.68 6.38 9Q4.95 9.72 4.95 11.14Q4.95 12.56 5.48 13.41Q6 14.26 6.84 14.82Q7.69 15.39 8.77 15.76Q9.86 16.14 11 16.47Q12.14 16.79 13.23 17.17Q14.31 17.54 15.16 18.12Q17.05 19.42 17.05 21.73Q17.05 24 15.12 25.93Q13.48 27.59 10.77 28.65Q8.31 29.62 6.06 29.62Q4.67 29.62 3.54 29.29Q2.41 28.97 1.94 28.72Q0.84 28.17 0.84 27.42Q0.84 26.22 4.42 24.26Q3.95 24.78 3.95 25.25Q3.95 25.73 4.26 26.07Q4.56 26.4 5.05 26.65Q5.53 26.89 6.13 27.04Q6.73 27.2 7.33 27.29Q8.42 27.47 9.31 27.47Q10.2 27.47 11.06 27.3Q11.92 27.14 12.59 26.73Q14.11 25.82 14.11 23.87Q14.11 20.84 10.27 19.37Q9.17 18.97 8.02 18.6Q6.88 18.23 5.78 17.84Q4.69 17.45 3.84 16.9Q1.94 15.65 1.94 13.61Q1.94 11.9 3.86 10.09Q5.52 8.53 8.03 7.4Q10.42 6.32 12.11 6.32Q13.62 6.32 14.55 6.61Q15.47 6.89 15.71 7.04Q15.95 7.18 15.95 7.38Q15.95 7.57 15.73 7.85Q15.52 8.12 15.17 8.43Q14.83 8.75 14.41 9.06Q14 9.37 13.59 9.64Q12.66 10.25 12.33 10.39Z"/><path class="brand-i" d="M19.92 15.89Q22.52 13.76 22.95 13.76H30.08Q29.88 13.79 29.12 14.45Q28.38 15.11 28.06 15.34Q27.36 15.89 27.05 15.89H25.89V30.18Q25.89 32.89 24.77 34.12H29.78Q29.56 34.15 28.81 34.81Q28.06 35.47 27.75 35.7Q27.05 36.25 26.73 36.25H21.44Q22.27 35.42 22.48 34.84Q22.84 33.92 22.84 32.51V15.89Z"/></svg>
+      <span class="brand-name">Sahil Islam</span>
+    </a>
+    <span class="status-pill">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span class="status-long">Open to roles &amp; freelance</span>
+      <span class="status-short">Open to work</span>
+    </span>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-small" href="https://drive.google.com/drive/folders/1ePMHj1isQyawTfmctIjSC4qRkC7o-DDK" target="_blank" rel="noopener">Resume <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ 2. HERO ============ -->
+    <section class="hero" id="top" data-hero>
+      <div class="hero-inner" data-hero-inner>
+        <h1 class="hero-title">
+          <span class="greet" aria-hidden="true"><span class="greet-word" data-greet>Hello,</span></span>
+          <span class="hero-name" data-hero-item aria-hidden="true">I’m Sahil<span class="accent">.</span></span>
+          <span class="visually-hidden">Hello, I’m Sahil.</span>
+        </h1>
+        <p class="hero-tagline" data-hero-item>Digital Product &amp; Interaction Designer — crafting ideas with pixels, play, and personality.</p>
+        <a class="scroll-cue" href="#contact" data-hero-item data-loop>
+          <span>Scroll to explore</span>
+          <span class="scroll-cue-line" aria-hidden="true"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ 3. GET IN TOUCH STRIP ============ -->
+    <section class="touch" id="contact" aria-label="Get in touch">
+      <div class="container touch-inner" data-reveal>
+        <p class="label">Get in touch</p>
+        <button class="copy-email" type="button" data-copy="sahil.islam6796@gmail.com">
+          <span class="copy-text">sahil.islam6796@gmail.com</span>
+          <span class="copy-hint" data-copy-hint>Click to copy</span>
+        </button>
+        <ul class="touch-links">
+          <li><a href="https://www.linkedin.com/in/sahil-islam/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          <li><a href="https://drive.google.com/drive/folders/1ePMHj1isQyawTfmctIjSC4qRkC7o-DDK" target="_blank" rel="noopener">Resume ↗</a></li>
+          <li><a href="https://calendly.com/sahil-islam6796/30min" target="_blank" rel="noopener">Book a call ↗</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 4. INTRO — word-by-word reveal ============ -->
+    <section class="intro" aria-labelledby="intro-title">
+      <div class="container">
+        <h2 class="label" id="intro-title">Hi, I’m Sahil.</h2>
+        <p class="intro-text" data-word-reveal>A Digital Product Designer with 4+ years of making mobile and web products that feel clear, considered and human. I work end to end — from untangling the problem to shaping flows, prototyping, and building design systems that keep things consistent at scale.</p>
+      </div>
+    </section>
+
+    <!-- ============ 5. I BUILD SYSTEMS — pinned assembly ============ -->
+    <section class="systems" aria-labelledby="systems-title" data-systems>
+      <div class="container systems-inner">
+        <div class="systems-copy">
+          <p class="label">How I work</p>
+          <h2 class="display systems-title" id="systems-title">I build <span class="accent">systems.</span></h2>
+          <ol class="systems-steps" aria-label="How it comes together">
+            <li data-step="0" class="is-active"><span>01</span> Tokens</li>
+            <li data-step="1"><span>02</span> Components</li>
+            <li data-step="2"><span>03</span> Products</li>
+          </ol>
+          <p class="systems-caption">Tokens become components. Components become products.</p>
+        </div>
+
+        <div class="stage" aria-hidden="true" data-stage>
+          <!-- Final product screen (assembles on scroll) -->
+          <div class="screen" data-screen>
+            <div class="screen-bar" data-screen-part><span>9:41</span><span class="screen-bar-icons"><i></i><i></i><i></i></span></div>
+            <div class="screen-head" data-screen-part>
+              <span class="screen-hello">Good morning</span>
+              <span class="screen-heading">Pick up where you left off</span>
+            </div>
+            <div class="card" data-card>
+              <div class="card-bg" data-card-part></div>
+              <div class="card-media" data-card-part><span class="card-chip">Lesson 3 of 8</span></div>
+              <div class="card-body">
+                <span class="card-title" data-card-part>Interaction basics</span>
+                <span class="card-line" data-card-part></span>
+                <span class="card-line short" data-card-part></span>
+                <span class="card-progress" data-card-part><i></i></span>
+                <span class="ui-btn" data-btn>Continue <b>→</b></span>
+              </div>
+            </div>
+            <div class="screen-peek" data-screen-part></div>
+            <div class="screen-tabs" data-screen-part><i class="on"></i><i></i><i></i><i></i></div>
+          </div>
+
+          <!-- Tokens (fly in, then snap into the button) -->
+          <div class="tokens">
+            <span class="tok tok-swatch" style="--c:var(--accent)" data-tok><em>color.accent</em></span>
+            <span class="tok tok-swatch" style="--c:var(--ink)" data-tok><em>color.ink</em></span>
+            <span class="tok tok-swatch" style="--c:var(--sand)" data-tok><em>color.sand</em></span>
+            <span class="tok tok-swatch" style="--c:var(--muted)" data-tok><em>color.muted</em></span>
+            <span class="tok tok-type" data-tok><b>Aa</b><em>type.display / 32</em></span>
+            <span class="tok tok-type small" data-tok><b>Aa</b><em>type.body / 16</em></span>
+            <span class="tok tok-space" data-tok><i style="--w:8px"></i><i style="--w:16px"></i><i style="--w:24px"></i><em>space.8 · 16 · 24</em></span>
+            <span class="tok tok-radius" data-tok><i></i><em>radius.12</em></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. BIG NUMBER ============ -->
+    <section class="years" aria-label="Four plus years of experience">
+      <div class="container">
+        <p class="years-number display" aria-hidden="true"><span data-counter data-to="4">4</span><span class="accent">+</span> years.</p>
+        <p class="years-sub" data-reveal>Still curious. Still shipping.</p>
+      </div>
+    </section>
+
+    <!-- ============ 7. MANIFESTO ============ -->
+    <section class="manifesto" aria-label="What I believe">
+      <article class="statement" data-statement>
+        <div class="container statement-inner">
+          <span class="statement-index">01 / 04</span>
+          <h2 class="display statement-line" data-lines>I design for the <span class="messy">messy</span> middle.</h2>
+          <p class="statement-follow" data-follow>Translating business strategy into something people can actually use.</p>
+        </div>
+      </article>
+      <article class="statement" data-statement>
+        <div class="container statement-inner">
+          <span class="statement-index">02 / 04</span>
+          <h2 class="display statement-line" data-lines>Digital is only <span class="half">half</span> the story.</h2>
+          <p class="statement-follow" data-follow>At CIID I took design off the screen — into objects, services and play.</p>
+        </div>
+      </article>
+      <article class="statement" data-statement>
+        <div class="container statement-inner">
+          <span class="statement-index">03 / 04</span>
+          <h2 class="display statement-line" data-lines><span class="details">Details</span> are the product.</h2>
+          <p class="statement-follow" data-follow>The small stuff is what makes it feel like itself.</p>
+        </div>
+      </article>
+      <article class="statement" data-statement>
+        <div class="container statement-inner">
+          <span class="statement-index">04 / 04</span>
+          <h2 class="display statement-line" data-lines>Prototype it. <span class="accent">Ship</span> it.</h2>
+          <p class="statement-follow" data-follow>Designs that run: I prototype with AI and code, test early, and speak developer so ideas ship faster.</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ 8. CTA ============ -->
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="container cta-inner">
+        <p class="label">Work with me</p>
+        <h2 class="display cta-title" id="cta-title" data-split>That’s what I make. <span class="muted">Let’s make something together.</span></h2>
+        <div class="cta-actions" data-reveal>
+          <a class="btn btn-accent" href="https://calendly.com/sahil-islam6796/30min" target="_blank" rel="noopener">Book a 30-min chat <span aria-hidden="true">↗</span></a>
+          <p class="cta-aside">or grab a coffee (or a football chat).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 9. SELECTED WORK — horizontal track ============ -->
+    <section class="work" id="work" aria-labelledby="work-title" data-work>
+      <div class="work-viewport">
+        <div class="work-track" data-work-track>
+          <div class="work-intro">
+            <p class="label">Selected work · 04</p>
+            <h2 class="display work-title" id="work-title">Things I’ve designed, shaped &amp; shipped.</h2>
+            <p class="work-intro-text">Two client platforms, a redesign for a global brand, and a design system I built for the love of consistency.</p>
+            <span class="work-hint" aria-hidden="true" data-loop>Keep scrolling <b>→</b></span>
+          </div>
+
+          <!-- Project card template: copy an <article class="work-card"> block to add a project (see README). -->
+          <article class="work-card">
+            <a class="work-link" href="#/work/matchmaker" data-project="matchmaker" data-cursor="view">
+              <div class="work-media"><img src="https://framerusercontent.com/images/zrAiCpXzPT3MtPckkz7yUC18xhQ.png?scale-down-to=1024" alt="Matchmaker app screens" loading="lazy" decoding="async" width="1024" height="750"></div>
+              <div class="work-meta">
+                <span class="work-num">01</span>
+                <ul class="tags"><li>Product design</li><li>Mobile</li><li>0 → 1</li></ul>
+              </div>
+              <h3 class="work-name">Matchmaker</h3>
+              <p class="work-line">A dual-sided matchmaking platform that helps matchmakers build trust.</p>
+              <p class="work-impact">Helped secure €100K initial government funding.</p>
+              <span class="work-cta">View case study <b>→</b></span>
+            </a>
+          </article>
+
+          <article class="work-card">
+            <a class="work-link" href="#/work/saintgobain" data-project="saintgobain" data-cursor="view">
+              <div class="work-media"><img src="https://framerusercontent.com/images/Dl32ul2h8ya2WwOCjXbr68VkKc.jpg?scale-down-to=1024" alt="Glass pyramid reflected in water — Saint-Gobain cover" loading="lazy" decoding="async" width="820" height="1024"></div>
+              <div class="work-meta">
+                <span class="work-num">02</span>
+                <ul class="tags"><li>Web</li><li>Information architecture</li><li>UX</li></ul>
+              </div>
+              <h3 class="work-name">Saint-Gobain</h3>
+              <p class="work-line">A full B2C website redesign — easier to find, easier to act on.</p>
+              <p class="work-impact">IA restructured to cut cognitive load — projected +20% enquiry conversions.</p>
+              <span class="work-cta">View case study <b>→</b></span>
+            </a>
+          </article>
+
+          <article class="work-card">
+            <a class="work-link" href="#/work/soundcloud-ds" data-project="soundcloud-ds" data-cursor="view">
+              <div class="work-media"><img src="https://framerusercontent.com/images/ZptX6hBrgN8nITZxYF8BYIMaoc.png?scale-down-to=1024" alt="SoundCloud design system typography and colour tokens" loading="lazy" decoding="async" width="1024" height="694"></div>
+              <div class="work-meta">
+                <span class="work-num">03</span>
+                <ul class="tags"><li>Design system</li><li>Tokens</li><li>Concept</li></ul>
+              </div>
+              <h3 class="work-name">SoundCloud Design System</h3>
+              <p class="work-line">A design system for SoundCloud’s product experience.</p>
+              <p class="work-impact">Tokens, components and patterns built to keep things consistent at scale.</p>
+              <span class="work-cta">View case study <b>→</b></span>
+            </a>
+          </article>
+
+          <article class="work-card">
+            <a class="work-link" href="#/work/docflix" data-project="docflix" data-cursor="view">
+              <div class="work-media"><img src="https://framerusercontent.com/images/QhfYCx6xVbdFN0bIsjHilN0PfD4.png?scale-down-to=1024" alt="Docflix on a laptop and phone" loading="lazy" decoding="async" width="1024" height="668"></div>
+              <div class="work-meta">
+                <span class="work-num">04</span>
+                <ul class="tags"><li>OTT</li><li>Web &amp; mobile</li><li>Healthcare</li></ul>
+              </div>
+              <h3 class="work-name">Docflix</h3>
+              <p class="work-line">A video-first learning platform for busy doctors.</p>
+              <p class="work-impact">Targeting +30% sign-up conversion.</p>
+              <span class="work-cta">View case study <b>→</b></span>
+            </a>
+          </article>
+
+          <div class="work-outro">
+            <p class="display">More from the lab <span class="accent">↓</span></p>
+            <p>Six explorations from my Master’s at CIID.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 10. EXPLORATIONS @CIID ============ -->
+    <section class="explore" id="explorations" aria-labelledby="explore-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="label">Explorations @CIID</p>
+          <h2 class="display section-title" id="explore-title" data-split>Off the screen, into the world.</h2>
+        </div>
+        <div class="explore-grid" data-stagger>
+          <a class="ex-card" href="#/work/tactiquest" data-project="tactiquest" data-cursor="view">
+            <div class="ex-media"><img src="https://framerusercontent.com/images/uw0AudIp5EH9qQDfJdIp0Bbb24.jpg?scale-down-to=1024" alt="TactiQuest on a tablet over a football pitch" loading="lazy" decoding="async" width="1024" height="682"></div>
+            <h3>TactiQuest</h3>
+            <p>A system that helps young footballers see the game better.</p>
+            <ul class="tags"><li>AR</li><li>Unity</li><li>UX Design Award ’26 nominee</li></ul>
+          </a>
+          <a class="ex-card" href="#/work/cura-collective" data-project="cura-collective" data-cursor="view">
+            <div class="ex-media"><img src="https://framerusercontent.com/images/fnhcmlQLIXjUzgqdvbIZKscIeFo.jpg?scale-down-to=1024" alt="Cura Collective poster in a courtyard" loading="lazy" decoding="async" width="1024" height="640"></div>
+            <h3>Cura Collective</h3>
+            <p>Building community beyond shared spaces.</p>
+            <ul class="tags"><li>Service design</li><li>Research</li></ul>
+          </a>
+          <a class="ex-card" href="#/work/lume" data-project="lume" data-cursor="view">
+            <div class="ex-media"><img src="https://framerusercontent.com/images/OmFwoHw4dc3x9zxDQWmNYdyxtU.png?scale-down-to=1024" alt="Testing Lume with a headset on a bike" loading="lazy" decoding="async" width="1024" height="636"></div>
+            <h3>Lume</h3>
+            <p>A system to expand awareness and keep riders safe.</p>
+            <ul class="tags"><li>Spatial computing</li><li>Arduino</li></ul>
+          </a>
+          <a class="ex-card" href="#/work/keywe" data-project="keywe" data-cursor="view">
+            <div class="ex-media"><img src="https://framerusercontent.com/images/AF3LIZKxeQaJ9NoZKNEg1hNGp0.png?scale-down-to=1024" alt="KeyWe, a wooden bird-shaped key holder" loading="lazy" decoding="async" width="1024" height="576"></div>
+            <h3>KeyWe</h3>
+            <p>A skittish, playful take on where your keys live.</p>
+            <ul class="tags"><li>Woodwork</li><li>Prototyping</li></ul>
+          </a>
+          <a class="ex-card" href="#/work/fortuna" data-project="fortuna" data-cursor="view">
+            <div class="ex-media"><img src="https://framerusercontent.com/images/PRxIc5zqJFiTjBFa2lNlNJYnkuI.png?scale-down-to=1024" alt="Fortuna, a slot machine with a printer" loading="lazy" decoding="async" width="1024" height="576"></div>
+            <h3>Fortuna</h3>
+            <p>A slot machine where meals are made by luck and printed with love.</p>
+            <ul class="tags"><li>Tangible UI</li><li>AI</li></ul>
+          </a>
+          <a class="ex-card" href="#/work/dumbputer" data-project="dumbputer" data-cursor="view">
+            <div class="ex-media"><img src="https://framerusercontent.com/images/1CXH9FR9ORX6jKNnEUVotlMfh8k.jpg?scale-down-to=1024" alt="Dumbputer, a computer with googly eyes" loading="lazy" decoding="async" width="768" height="1024"></div>
+            <h3>Dumbputer</h3>
+            <p>Computers that decide to drive you crazy.</p>
+            <ul class="tags"><li>Processing</li><li>Physical computing</li></ul>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 11. ABOUT / EXPERIENCE ============ -->
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-top">
+          <figure class="about-portrait" data-reveal>
+            <img src="https://framerusercontent.com/images/Ly8bNcr3tJ8BE2OPqshIiLHenZ0.jpeg?scale-down-to=1024" alt="Sahil presenting his work" loading="lazy" decoding="async" width="683" height="1024">
+          </figure>
+          <div class="about-intro">
+            <p class="label">About</p>
+            <h2 class="display section-title" id="about-title" data-split>From screens to spaces, I design experiences people actually feel.</h2>
+            <p data-reveal>I’ve spent 4+ years designing flows, prototypes and design systems for brands like Saint-Gobain, Mankind Pharma, Kotak Securities and RAKBANK — mostly at Treniq and Lollypop Design Studio, where I learned to turn complex problems into calm, minimal solutions.</p>
+            <p data-reveal>Then I went to the Copenhagen Institute of Interaction Design in Bergamo, Italy, and took my practice off the screen: physical products, services and emerging tech. Now I design for the space where digital and physical meet.</p>
+          </div>
+        </div>
+
+        <div class="about-cols">
+          <div class="about-col">
+            <h3 class="col-title">Experience</h3>
+            <ol class="timeline" data-stagger>
+              <li class="now">
+                <span class="tl-when">2025 · Now</span>
+                <span class="tl-role">Interaction Designer</span>
+                <span class="tl-where">CIID projects with Roche, LEGO, Lara Translate &amp; The Abundance Circle</span>
+              </li>
+              <li>
+                <span class="tl-when">2021–23</span>
+                <span class="tl-role">Product Designer</span>
+                <span class="tl-where">Lollypop Design Studio · Bengaluru</span>
+              </li>
+              <li>
+                <span class="tl-when">2020–21</span>
+                <span class="tl-role">Product &amp; Visual Designer</span>
+                <span class="tl-where">Self-employed · Remote</span>
+              </li>
+              <li>
+                <span class="tl-when">2019</span>
+                <span class="tl-role">Product Designer</span>
+                <span class="tl-where">Treniq</span>
+              </li>
+              <li>
+                <span class="tl-when">2018</span>
+                <span class="tl-role">Design Intern</span>
+                <span class="tl-where">Explara</span>
+              </li>
+            </ol>
+          </div>
+          <div class="about-col">
+            <h3 class="col-title">Education</h3>
+            <ol class="timeline" data-stagger>
+              <li>
+                <span class="tl-when">2024–25</span>
+                <span class="tl-role">Master’s in Interaction Design</span>
+                <span class="tl-where">CIID · Bergamo, Italy</span>
+              </li>
+              <li>
+                <span class="tl-when">2018–19</span>
+                <span class="tl-role">UX Design Certification</span>
+                <span class="tl-where">DesignBoat UI/UX School</span>
+              </li>
+              <li>
+                <span class="tl-when">2014–18</span>
+                <span class="tl-role">B.Tech, Computer Science</span>
+                <span class="tl-where">Graphic Era University · Dehradun</span>
+              </li>
+            </ol>
+            <h3 class="col-title">Toolkit</h3>
+            <ul class="pills" data-stagger>
+              <li>Figma</li><li>Framer</li><li>Origami</li><li>Sketch</li><li>Adobe CC</li><li>After Effects</li><li>Processing</li><li>Arduino</li><li>Unity</li><li>CSS</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="brands">
+        <p class="label container">Brands I’ve worked with</p>
+        <div class="marquee" data-loop aria-label="Brands: Saint-Gobain, Mankind Pharma, Kotak Securities, RAKBANK, Furlenco, Global Indian International School, Roche, Lara Translate, The Abundance Circle, Lollypop Design Studio, Treniq, Explara">
+          <ul class="marquee-track" aria-hidden="true">
+            <li><img src="https://framerusercontent.com/images/MpsLrbLpIy3Flv2VT56UOqKH7GU.png?scale-down-to=512" alt="" loading="lazy" decoding="async"></li>
+            <li><img src="https://framerusercontent.com/images/pzvI5LB8S27ovk1g2ss7auUwl8.png?scale-down-to=512" alt="" loading="lazy" decoding="async"></li>
+            <li><img src="https://framerusercontent.com/images/tuWEwiWAaWEdaTXFRKiBMZd6dTo.png?scale-down-to=512" alt="" loading="lazy" decoding="async"></li>
+            <li><img src="https://framerusercontent.com/images/3ZeNuoFSdxmfVUAuSwwkchtXTM.png?scale-down-to=512" alt="" loading="lazy" decoding="async"></li>
+            <li><img src="https://framerusercontent.com/images/4aZG8hutH4OIUehsq5BuuuYY.png?scale-down-to=512" alt="" loading="lazy" decoding="async"></li>
+            <li><img src="https://framerusercontent.com/images/tvU7256vZUIAvy1VggWLYRFhdU.png?scale-down-to=512" alt="" loading="lazy" decoding="async"></li>
+            <li><img src="https://framerusercontent.com/images/A0FYJvkbtvI7aP2MQSp5oc9uBY.png?scale-down-to=512" alt="" loading="lazy" decoding="async"></li>
+            <li><img src="https://framerusercontent.com/images/JHCU1IcSySd3abTDEww1lfVb92w.png?scale-down-to=512" alt="" loading="lazy" decoding="async"></li>
+            <li><img src="https://framerusercontent.com/images/b2csfMTdsPHLU1EjcFpAdyFo.png?scale-down-to=512" alt="" loading="lazy" decoding="async"></li>
+            <li><img src="https://framerusercontent.com/images/Yoc5nrGC9mYYjKiP19WttjsRfg.png?scale-down-to=512" alt="" loading="lazy" decoding="async"></li>
+            <li><img src="https://framerusercontent.com/images/VjYsVA2lS3SbG5ecpiH3QJrLZlA.png?scale-down-to=512" alt="" loading="lazy" decoding="async"></li>
+            <li><img src="https://framerusercontent.com/images/SCPzc0aCMF2ahErRtgjBgZHpQU.png?scale-down-to=512" alt="" loading="lazy" decoding="async"></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 12. LOCATION + LIFE OUTSIDE DESIGN ============ -->
+    <section class="life" aria-labelledby="life-title">
+      <div class="container">
+        <div class="life-head">
+          <div>
+            <p class="label">Based in</p>
+            <h2 class="display section-title" id="life-title" data-split>Bengaluru, India — open to relocate.</h2>
+          </div>
+          <span class="plate" data-reveal><span class="plate-ind" aria-hidden="true">IND</span><span class="plate-num">KA 01</span></span>
+        </div>
+
+        <div class="life-body">
+          <div class="life-text">
+            <h3 class="col-title">Life outside design</h3>
+            <p data-reveal>When I’m not pushing pixels I’m probably shouting at a Spurs match, at the gym, halfway up a hill or a climbing wall, or hunting down something good to eat.</p>
+            <ul class="chips" data-chips data-loop aria-label="Interests (you can drag these around)">
+              <li data-speed="-0.6">Spurs <span aria-hidden="true">⚽</span></li>
+              <li data-speed="0.4">Gym <span aria-hidden="true">🏋️</span></li>
+              <li data-speed="-0.3">Hiking <span aria-hidden="true">🥾</span></li>
+              <li data-speed="0.7">Rock climbing <span aria-hidden="true">🧗</span></li>
+              <li data-speed="-0.5">Cycling <span aria-hidden="true">🚴</span></li>
+              <li data-speed="0.3">F1 <span aria-hidden="true">🏎️</span></li>
+              <li data-speed="-0.4">Food <span aria-hidden="true">🍜</span></li>
+              <li data-speed="0.5">Meditation <span aria-hidden="true">🧘</span></li>
+            </ul>
+            <p class="chips-hint" aria-hidden="true">Psst, these move. Try dragging one.</p>
+          </div>
+          <div class="photos" data-photos>
+            <figure style="--r:-4deg"><img src="https://framerusercontent.com/images/cN5gcjxGSjf6Vpt8dBg9lJHycE8.jpeg?scale-down-to=512" alt="Walking up a hill road with friends" loading="lazy" decoding="async"></figure>
+            <figure style="--r:3deg"><img src="https://framerusercontent.com/images/SPkSVpKuJiKV6TH5ICFHXqe7soA.jpeg?scale-down-to=512" alt="Hiking along a coastal trail" loading="lazy" decoding="async"></figure>
+            <figure style="--r:-2deg"><img src="https://framerusercontent.com/images/1uyhhdzcNxSNjJv6pV0ukaN1yU.png?scale-down-to=512" alt="Outside a football stadium at night" loading="lazy" decoding="async"></figure>
+            <figure style="--r:4deg"><img src="https://framerusercontent.com/images/QvTsguwSA4gQoyr5GPAiVkUXgFc.jpeg?scale-down-to=1024" alt="A car selfie with two friends" style="object-position: 50% 85%" loading="lazy" decoding="async"></figure>
+            <figure style="--r:-3deg"><img src="https://framerusercontent.com/images/88waz37BRlibGwbsQGJdd2IfrI.jpeg?scale-down-to=512" alt="A night out with friends" loading="lazy" decoding="async"></figure>
+            <figure style="--r:2deg"><img src="https://framerusercontent.com/images/60knIjDzNlpLko2aHXUWO4G8.jpeg?scale-down-to=512" alt="Classmates in front of a flower-covered shop" loading="lazy" decoding="async"></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ 14. FOOTER ============ -->
+  <footer class="footer" aria-labelledby="footer-title">
+    <div class="container">
+      <div class="footer-top">
+        <p class="label">Contact</p>
+        <h2 class="display footer-title" id="footer-title" data-split>Let’s talk <span class="accent">design.</span></h2>
+      </div>
+      <button class="copy-email copy-email-big" type="button" data-copy="sahil.islam6796@gmail.com">
+        <span class="copy-text">sahil.islam6796@gmail.com</span>
+        <span class="copy-hint" data-copy-hint>Click to copy</span>
+      </button>
+      <div class="footer-bottom">
+        <ul class="footer-links">
+          <li><a href="https://www.linkedin.com/in/sahil-islam/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://dribbble.com/sahil_islam96" target="_blank" rel="noopener">Dribbble</a></li>
+          <li><a href="https://www.behance.net/sahilislam27cd" target="_blank" rel="noopener">Behance</a></li>
+          <li><a href="https://drive.google.com/drive/folders/1ePMHj1isQyawTfmctIjSC4qRkC7o-DDK" target="_blank" rel="noopener">Resume</a></li>
+          <li><a href="https://calendly.com/sahil-islam6796/30min" target="_blank" rel="noopener">Calendly</a></li>
+        </ul>
+        <p class="copyright">© 2026 Sahil Islam</p>
+        <a class="to-top" href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ PROJECT OVERLAY (DESIGN.md §8) ============ -->
+  <div class="pj" data-pj hidden>
+    <div class="pj-scrim" data-pj-scrim></div>
+    <div class="pj-panel" role="dialog" aria-modal="true" aria-labelledby="pj-title" tabindex="-1" data-pj-panel data-lenis-prevent>
+      <div class="pj-bar" data-pj-bar>
+        <p class="pj-bar-title" data-pj-bar-title></p>
+        <button class="pj-close" type="button" aria-label="Close case study" data-pj-close><span aria-hidden="true">×</span></button>
+        <span class="pj-progress" aria-hidden="true" data-pj-progress></span>
+      </div>
+      <article class="pj-article" data-pj-article>
+        <header class="pj-hero">
+          <p class="label">Case study · <span data-pj-num></span></p>
+          <h2 class="display section-title" id="pj-title" data-pj-title></h2>
+          <div class="pj-intro">
+            <p class="pj-lead" data-pj-lead></p>
+            <ul class="tags" data-pj-tags></ul>
+          </div>
+        </header>
+        <div class="pj-content" data-pj-content></div>
+        <footer class="pj-foot">
+          <div class="pj-foot-inner">
+            <a class="pj-next" href="#" data-pj-next>
+              <span class="label">Next project</span>
+              <span class="pj-next-name"><span data-pj-next-name></span> <span class="pj-arrow" aria-hidden="true">→</span></span>
+            </a>
+            <button class="btn" type="button" data-pj-back>Back to all work</button>
+          </div>
+        </footer>
+      </article>
+    </div>
+  </div>
+
+  <!-- ============ "BEST ON DESKTOP" NOTICE (mobile, once per session) ============ -->
+  <div class="sheet" role="dialog" aria-modal="false" aria-labelledby="sheet-title" hidden data-sheet>
+    <p class="sheet-title" id="sheet-title">This site is best experienced on desktop.</p>
+    <button class="btn" type="button" data-sheet-close>Continue here</button>
+  </div>
+
+  <div class="cursor" aria-hidden="true" data-cursor-el><span>View</span></div>
+  <p class="visually-hidden" aria-live="polite" data-live></p>
+
+  <!-- Libraries (jsDelivr). GSAP 3.13+ includes SplitText for free. -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.31/dist/lenis.min.js" defer></script>
+  <script src="js/home.js" defer></script>
+</body>
+</html>

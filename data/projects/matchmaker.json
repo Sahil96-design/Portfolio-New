@@ -1,0 +1,786 @@
+{
+ "slug": "matchmaker",
+ "title": "Sahil Islam",
+ "source": "matchmaker.html",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Designing a scalable platform that empowers matchmakers and builds trust."
+  },
+  {
+   "type": "paragraph",
+   "html": "Matchmakers is a mobile-first digital platform that connects match-seekers with verified local matchmakers, helping people find life partners in a way that respects Indian traditions while using modern digital tools."
+  },
+  {
+   "type": "paragraph",
+   "html": "Unlike typical matrimony apps, Matchmakers does not replace human matchmakers — it empowers them digitally, creating a hybrid system that blends offline cultural practices with online convenience, transparency, and trust."
+  },
+  {
+   "type": "paragraph",
+   "html": "I worked on this project from concept to high-fidelity prototype, collaborating closely with stakeholders and playing a key role in shaping both the UX and the visual identity of the product."
+  },
+  {
+   "type": "image",
+   "original": "https://framerusercontent.com/images/1SEjrsGSSni8IHakstWuOaddyp0.png?width=1324&height=998",
+   "alt": "",
+   "width": 959,
+   "height": 723,
+   "src": "images/projects/matchmaker/1SEjrsGSSni8IHakstWuOaddyp0.png"
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Matchmaker"
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "paragraph",
+      "strong": true,
+      "html": "Role"
+     },
+     {
+      "type": "paragraph",
+      "strong": true,
+      "html": "User Research, User Interviews, Prototyping, Experience Design"
+     }
+    ],
+    [
+     {
+      "type": "paragraph",
+      "strong": true,
+      "html": "Time"
+     },
+     {
+      "type": "paragraph",
+      "strong": true,
+      "html": "6 Month, April 2023-September 2023"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "paragraph",
+      "strong": true,
+      "html": "Tools"
+     },
+     {
+      "type": "paragraph",
+      "strong": true,
+      "html": "Figma"
+     }
+    ],
+    [
+     {
+      "type": "paragraph",
+      "strong": true,
+      "html": "Team Mates"
+     },
+     {
+      "type": "paragraph",
+      "strong": true,
+      "html": "Abhishek Sharma, Twinkle Budhiraja, Raj Vichare, Diksha Ashok, Anna Mary Sojan"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "My role"
+  },
+  {
+   "type": "paragraph",
+   "html": "I was leading the UI &amp; Visual Aspect, and also contributed to UX through:"
+  },
+  {
+   "type": "paragraph",
+   "strong": true,
+   "html": "What I owned:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Visual design direction of the app",
+    "Brand system (colors, typography, components)",
+    "Illustration direction (Indian cultural aesthetics)",
+    "Final high-fidelity screens",
+    "Interactive prototype"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "strong": true,
+   "html": "What I collaborated on (UX):"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "User flows for match-seekers and matchmakers",
+    "Information architecture",
+    "Wireframes (15+ sitemaps, 150+ wireframes)",
+    "Feature definition and screen structure"
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "heading",
+      "level": 1,
+      "html": "Challenge"
+     }
+    ],
+    [
+     {
+      "type": "heading",
+      "level": 2,
+      "html": "Product Perspective"
+     }
+    ],
+    [
+     {
+      "type": "paragraph",
+      "html": "Matchmaking in India is deeply rooted in family, community, and trust. However:"
+     },
+     {
+      "type": "list",
+      "ordered": false,
+      "items": [
+       "Most online matrimony platforms feel transactional and impersonal.",
+       "Fake profiles and lack of verification create distrust.",
+       "Traditional matchmakers still operate mostly via WhatsApp and phone calls.",
+       "Users struggle to find quality matches across multiple platforms."
+      ]
+     },
+     {
+      "type": "paragraph",
+      "html": "Matchmakers needed to:"
+     },
+     {
+      "type": "list",
+      "ordered": false,
+      "items": [
+       "Digitalise traditional matchmaking",
+       "Preserve cultural values",
+       "Build trust",
+       "Make the experience simpler and more transparent"
+      ]
+     }
+    ],
+    [
+     {
+      "type": "heading",
+      "level": 2,
+      "html": "UX Perspective"
+     }
+    ],
+    [
+     {
+      "type": "paragraph",
+      "html": "Designing for two very different users in one platform:"
+     },
+     {
+      "type": "paragraph",
+      "strong": true,
+      "html": "Match-seekers needed:"
+     },
+     {
+      "type": "list",
+      "ordered": false,
+      "items": [
+       "Real, verified profiles",
+       "Help from trusted matchmakers",
+       "Less complexity",
+       "Fewer paid subscriptions across platforms"
+      ]
+     },
+     {
+      "type": "paragraph",
+      "strong": true,
+      "html": "Matchmakers needed:"
+     },
+     {
+      "type": "list",
+      "ordered": false,
+      "items": [
+       "Better client management",
+       "Digital tracking instead of WhatsApp chaos",
+       "Wider reach beyond local networks",
+       "Easier payment tracking"
+      ]
+     },
+     {
+      "type": "paragraph",
+      "html": "This required two parallel user journeys with overlapping touchpoints."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "row",
+         "columns": [
+          [
+           {
+            "type": "heading",
+            "level": 1,
+            "html": "90"
+           }
+          ],
+          [
+           {
+            "type": "heading",
+            "level": 1,
+            "html": "%"
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        {
+         "type": "heading",
+         "level": 3,
+         "html": "of marriages in India"
+        },
+        {
+         "type": "heading",
+         "level": 3,
+         "html": "are arranged"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "row",
+         "columns": [
+          [
+           {
+            "type": "heading",
+            "level": 1,
+            "html": "10"
+           }
+          ],
+          [
+           {
+            "type": "heading",
+            "level": 1,
+            "html": "mln"
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        {
+         "type": "heading",
+         "level": 3,
+         "html": "weddings happen"
+        },
+        {
+         "type": "heading",
+         "level": 3,
+         "html": "annually in India"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "heading",
+         "level": 1,
+         "html": "130"
+        }
+       ],
+       [
+        {
+         "type": "heading",
+         "level": 1,
+         "html": "B"
+        }
+       ]
+      ]
+     },
+     {
+      "type": "heading",
+      "level": 3,
+      "html": "dollar is the annual"
+     },
+     {
+      "type": "heading",
+      "level": 3,
+      "html": "Indian wedding industry"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Design Principle and key insights"
+  },
+  {
+   "type": "paragraph",
+   "html": "We began with stakeholder interviews and a structured questionnaire to understand:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "How people currently find partners",
+    "Pain points in existing systems",
+    "Expectations from a digital platform"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "strong": true,
+   "html": "Key insights:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Trust is the biggest barrier in online matchmaking.",
+    "People still prefer matchmakers over fully automated apps.",
+    "WhatsApp-based matchmaking is inefficient and chaotic.",
+    "Users are exhausted by multiple paid matrimony apps with low success rates.",
+    "Matchmakers struggle with client tracking and digital tools."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "strong": true,
+   "html": "Core Jobs to Be Done"
+  },
+  {
+   "type": "paragraph",
+   "strong": true,
+   "html": "For Match-seekers:"
+  },
+  {
+   "type": "paragraph",
+   "html": "“Help me find a serious, compatible partner I can trust.”"
+  },
+  {
+   "type": "paragraph",
+   "strong": true,
+   "html": "For Matchmakers:"
+  },
+  {
+   "type": "paragraph",
+   "html": "“Help me manage my clients digitally and grow my business.”"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "html": "Matchseeker Information Architecture"
+  },
+  {
+   "type": "image",
+   "original": "https://framerusercontent.com/images/ay8IjkFDWMpaddvQjnsynxiqKTM.png?width=1920&height=1140",
+   "alt": "",
+   "width": 960,
+   "height": 570,
+   "src": "images/projects/matchmaker/ay8IjkFDWMpaddvQjnsynxiqKTM.png"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "html": "Matchmaker Information Architecture"
+  },
+  {
+   "type": "image",
+   "original": "https://framerusercontent.com/images/KIeXtb13PtxpvOJv6HYczg3Tc.png?width=1920&height=1140",
+   "alt": "",
+   "width": 960,
+   "height": 570,
+   "src": "images/projects/matchmaker/KIeXtb13PtxpvOJv6HYczg3Tc.png"
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "heading",
+      "level": 1,
+      "html": "Goals"
+     }
+    ],
+    [
+     {
+      "type": "heading",
+      "level": 2,
+      "html": "Business Goals"
+     }
+    ],
+    [
+     {
+      "type": "list",
+      "ordered": false,
+      "items": [
+       "Build a trusted pan-India matchmaking platform",
+       "Onboard more matchmakers and match-seekers",
+       "Introduce a subscription model (pay-per-profile)",
+       "Expand into wedding planning and vendor services",
+       "Become a one-stop wedding ecosystem"
+      ]
+     }
+    ],
+    [
+     {
+      "type": "heading",
+      "level": 2,
+      "html": "User Goals"
+     }
+    ],
+    [
+     {
+      "type": "paragraph",
+      "strong": true,
+      "html": "Match-seekers wanted:"
+     },
+     {
+      "type": "list",
+      "ordered": false,
+      "items": [
+       "Genuine profiles",
+       "Expert matchmaker guidance",
+       "Easier family communication",
+       "Better quality matches"
+      ]
+     },
+     {
+      "type": "paragraph",
+      "strong": true,
+      "html": "Matchmakers wanted:"
+     },
+     {
+      "type": "list",
+      "ordered": false,
+      "items": [
+       "Digital tools to manage clients",
+       "Broader reach",
+       "Better payment tracking",
+       "Easier profile sharing"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "heading",
+      "level": 1,
+      "html": "Design Screens"
+     }
+    ],
+    [
+     {
+      "type": "heading",
+      "level": 2,
+      "html": "Redefining"
+     }
+    ],
+    [
+     {
+      "type": "list",
+      "ordered": false,
+      "items": [
+       "Built separate user flows for match-seeker and matchmaker",
+       "Created information architecture for both journeys",
+       "Iterative wireframing and client feedback"
+      ]
+     }
+    ],
+    [
+     {
+      "type": "heading",
+      "level": 2,
+      "html": "Design Direction"
+     }
+    ],
+    [
+     {
+      "type": "paragraph",
+      "html": "We chose a mobile-first approach with a blend of:"
+     },
+     {
+      "type": "list",
+      "ordered": false,
+      "items": [
+       "Matrimony experience",
+       "Social media interaction",
+       "Traditional trust signals"
+      ]
+     }
+    ],
+    [
+     {
+      "type": "heading",
+      "level": 2,
+      "html": "Visual Identity"
+     }
+    ],
+    [
+     {
+      "type": "list",
+      "ordered": false,
+      "items": [
+       "Primary color: Royal Navy Blue → trust, stability, reliability",
+       "Secondary color: Gold → luxury, wedding, tradition"
+      ]
+     },
+     {
+      "type": "paragraph",
+      "html": "Typography:"
+     },
+     {
+      "type": "paragraph",
+      "html": "Playfair Display (headings — elegant, premium)"
+     },
+     {
+      "type": "paragraph",
+      "html": "Open Sans (body — clean, readable, multilingual)"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "image",
+   "original": "https://framerusercontent.com/images/isaWMMCuStnDJ0JCYeLxZ6jQ.png?width=1920&height=920",
+   "alt": "",
+   "width": 960,
+   "height": 460,
+   "src": "images/projects/matchmaker/isaWMMCuStnDJ0JCYeLxZ6jQ.png"
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "list",
+      "ordered": true,
+      "items": [
+       "Onboarding Screens"
+      ]
+     }
+    ],
+    [
+     {
+      "type": "paragraph",
+      "html": "We made the mobile app onboarding as a carousel based swipe interaction which was intended to delight the user while providing essential informations regarding the product offerings."
+     },
+     {
+      "type": "paragraph",
+      "html": "This screens had to be attractive for the user to feel enthusiastic about exploring the app."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "image",
+   "original": "https://framerusercontent.com/images/uRWRGTkHQutIMQj49VishjH0.png?width=1920&height=1258",
+   "alt": "",
+   "width": 960,
+   "height": 629,
+   "src": "images/projects/matchmaker/uRWRGTkHQutIMQj49VishjH0.png"
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "list",
+      "ordered": true,
+      "items": [
+       "Homepage Screens"
+      ]
+     }
+    ],
+    [
+     {
+      "type": "paragraph",
+      "html": "As the product have 2 laterals, one for match-seeker and one for matchmaker, we have 2 homepage for each. The homepage helps us know about the important information required to access."
+     },
+     {
+      "type": "paragraph",
+      "html": "For match seeker it shows all the  potential partners and which matchmaker they are associated with."
+     },
+     {
+      "type": "paragraph",
+      "html": "For match-maker, it shows all it’s current clients i.e. match-seeker and what’s the status of their journey to find the partner."
+     },
+     {
+      "type": "paragraph",
+      "html": "We decided to go with 3 fold filter-profile-preference split display as our research suggested that the user usually works with these three pieces of information to make decisions for choosing the right partner for themselves."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "video",
+   "src": "videos/projects/matchmaker/61Gzv20PMKlLBa8GBiJsAt2KhfE.mp4",
+   "autoplay": true,
+   "loop": true,
+   "muted": true,
+   "original": "https://framerusercontent.com/assets/61Gzv20PMKlLBa8GBiJsAt2KhfE.mp4"
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "list",
+      "ordered": true,
+      "items": [
+       "Find your matchmaker"
+      ]
+     }
+    ],
+    [
+     {
+      "type": "paragraph",
+      "html": "Find your matchmaker section helps you find the matchmaker near you or any matchmaker according to your preference. When user don’t have a matchmaker, it will show a message that the user needs to get a matchmaker."
+     },
+     {
+      "type": "paragraph",
+      "html": "When we click on the connect button, a bottom sheet will appear with which user(match-seeker) can send a personalised message to invite matchmaker to collaborate and help the user with potential partner requirements."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "video",
+   "src": "videos/projects/matchmaker/fzuIlUTwwPxO22aekYiUSkLYpM.mp4",
+   "autoplay": true,
+   "loop": true,
+   "muted": true,
+   "original": "https://framerusercontent.com/assets/fzuIlUTwwPxO22aekYiUSkLYpM.mp4"
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "list",
+      "ordered": true,
+      "items": [
+       "Discover Screen"
+      ]
+     }
+    ],
+    [
+     {
+      "type": "paragraph",
+      "html": "The discover page shows all the profiles near you in a reel format so as to give a social media experience into the platform. If you’re a matchmaker, you can easily share the profile to your client based on their compatibilty."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "video",
+   "src": "videos/projects/matchmaker/O7vOC1zTT4ZcFOGgMtRX9Ksw.mp4",
+   "autoplay": true,
+   "loop": true,
+   "muted": true,
+   "original": "https://framerusercontent.com/assets/O7vOC1zTT4ZcFOGgMtRX9Ksw.mp4"
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "list",
+      "ordered": true,
+      "items": [
+       "Membership Plan Screen"
+      ]
+     }
+    ],
+    [
+     {
+      "type": "paragraph",
+      "html": "Membership plan page shows the user different type of membership plan which are categorised into 4 types: GOLD, SILVER, BRONZE, DIAMOND plan. You can select it and review it and pursue your plan according to your requirement."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "video",
+   "src": "videos/projects/matchmaker/aGD6SThyraZUCCmUBTiAdB1Mb1A.mp4",
+   "autoplay": true,
+   "loop": true,
+   "muted": true,
+   "original": "https://framerusercontent.com/assets/aGD6SThyraZUCCmUBTiAdB1Mb1A.mp4"
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Impact"
+  },
+  {
+   "type": "paragraph",
+   "html": "The first prototype was presented to the Government of Karnataka, and the client received funding of 100,000 Euros to build the product."
+  },
+  {
+   "type": "paragraph",
+   "html": "The app moved into development with a planned market launch in 2024."
+  },
+  {
+   "type": "paragraph",
+   "html": "The platform set the foundation for future wedding services including venues, planners, caterers, and photographers."
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Key Learnings"
+  },
+  {
+   "type": "paragraph",
+   "html": "This was my first project which was focused on People based Product which I lead on the Visual Aspect End-to-end. I was involved in each stages, from discovery to Delivery and these are some pointers which i learned:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Design can deeply impact people’s lives, especially in cultural contexts like marriage.",
+    "Technology should modernize tradition — not erase it.",
+    "Trust is the most important design principle in sensitive domains.-",
+    "UX is not just about usability; it’s about emotions, safety, and relationships."
+   ]
+  }
+ ]
+}

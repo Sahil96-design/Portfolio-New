@@ -1,0 +1,324 @@
+{
+ "slug": "cura-collective",
+ "title": "Sahil Islam",
+ "source": "cura-collective.html",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Designing a building community beyond shared spaces."
+  },
+  {
+   "type": "image",
+   "original": "https://framerusercontent.com/images/fnhcmlQLIXjUzgqdvbIZKscIeFo.jpg?scale-down-to=2048&width=3360&height=2100",
+   "alt": "",
+   "width": 959,
+   "height": 599,
+   "src": "images/projects/cura-collective/fnhcmlQLIXjUzgqdvbIZKscIeFo.jpg"
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "heading",
+      "level": 1,
+      "html": "The Cura Collective"
+     }
+    ],
+    [
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Role"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "User Research, User Interviews, Prototyping, Experience Design"
+        }
+       ],
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Course"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Service Design, CIID"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "3 Weeks, March 2025"
+        }
+       ]
+      ]
+     },
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Tools"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Figma, Reduct"
+        }
+       ],
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Team Mates"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "<a href=\"https://www.linkedin.com/in/eva-barth-2001a8243/\">Eva Barth</a>, <a href=\"https://www.linkedin.com/in/gayatri-kalra-799719208/\">Gayatri Kalra</a>, <a href=\"https://www.linkedin.com/in/vedant-j-802554bb/\">Vedant Jain</a>"
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "type": "image",
+   "original": "https://framerusercontent.com/images/UZm52DsamtoqCdEks3DXziM9FE.png?scale-down-to=2048&width=3360&height=2100",
+   "alt": "",
+   "width": 959,
+   "height": 599,
+   "src": "images/projects/cura-collective/UZm52DsamtoqCdEks3DXziM9FE.png"
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "What is Cura Collective?"
+  },
+  {
+   "type": "paragraph",
+   "html": "The Cura Collective was a three-week project in a service design course led by <a href=\"https://www.linkedin.com/in/marziaarico/\">Marcia Aricó</a>, <a href=\"https://www.linkedin.com/in/mayonissen/\">Mayo Nissen</a>, and <a href=\"https://www.linkedin.com/in/manali-mohanty/\">Manali Mohanty</a>. The team explored service interventions in housing in Bergamo, with a focus on communal housing and co-living. Through interviews with residents, property managers, agencies, and housing experts—alongside field visits to communal housing spaces in Milan and Bergamo—they identified that people often underestimate the value of communal living until they experience it, and that a strong community requires more than shared space; it needs structured interactions and engagement."
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/Vw1ncV3rsJPRAhBWoy8qkCJWbc.png?scale-down-to=2048&width=3360&height=2100",
+      "alt": "",
+      "width": 464,
+      "height": 290,
+      "src": "images/projects/cura-collective/Vw1ncV3rsJPRAhBWoy8qkCJWbc.png"
+     },
+     {
+      "type": "paragraph",
+      "html": "Defination of our service, The Cura Collective."
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/LePxLOoHmsrzdtqOeXGzk1HENA.jpg?width=1280&height=853",
+      "alt": "",
+      "width": 464,
+      "height": 309,
+      "src": "images/projects/cura-collective/LePxLOoHmsrzdtqOeXGzk1HENA.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "Ideating on how the service needs to be provided to the users."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Design Principle"
+  },
+  {
+   "type": "paragraph",
+   "html": "Cura Collective was built on the principle that sustainable communal living depends not only on shared spaces but also on structured, consistent opportunities for interaction and collaboration. The design aimed to create a community-building system that fosters meaningful connections, shared responsibilities, and a sense of belonging."
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/4LBztheYs1N2Z6bbJ5Iw5QDYkg.jpg?scale-down-to=2048&width=4032&height=3024",
+      "alt": "",
+      "width": 464,
+      "height": 348,
+      "src": "images/projects/cura-collective/4LBztheYs1N2Z6bbJ5Iw5QDYkg.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "We interviewed Marta and her husband Francesco who lives in social housing complex called Cenni in Milan."
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/lghAimqfpv6pmEmUXQzvpzmLo.jpg?scale-down-to=2048&width=4032&height=3024",
+      "alt": "",
+      "width": 464,
+      "height": 348,
+      "src": "images/projects/cura-collective/lghAimqfpv6pmEmUXQzvpzmLo.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "Marco, a realtor told us about his experiences and challenges on how to provide customer the right place."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "How it Works?"
+  },
+  {
+   "type": "paragraph",
+   "html": "Based on research insights, the team designed a system where residents work together to maintain their shared spaces while building stronger social ties. Residents receive task assignments, track their completion, and contribute toward a collective community reward. The process culminates in a monthly celebration to recognize contributions and achievements, reinforcing participation and cohesion."
+  },
+  {
+   "type": "paragraph",
+   "html": "<br>Key touchpoints included:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Onboarding packet to introduce new residents to the system",
+    "Task tickets for clear and fair distribution of responsibilities",
+    "Miniature model of the Cura Community Plaza as a visual anchor for the concept",
+    "Completion/progress posters to track collective achievements"
+   ]
+  },
+  {
+   "type": "image",
+   "original": "https://framerusercontent.com/images/ol2o6za9L7DgCYGlZe2MREWiqzU.png?scale-down-to=2048&width=3360&height=2100",
+   "alt": "",
+   "width": 959,
+   "height": 599,
+   "src": "images/projects/cura-collective/ol2o6za9L7DgCYGlZe2MREWiqzU.png"
+  },
+  {
+   "type": "paragraph",
+   "html": "A step-by-step overview of the Cura Collective’s process, including a clear breakdown of the workflow into three distinct categories."
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/qZfmMTWdKO3ZX18m1eyge2q7s.png?scale-down-to=2048&width=3360&height=2100",
+      "alt": "",
+      "width": 464,
+      "height": 290,
+      "src": "images/projects/cura-collective/qZfmMTWdKO3ZX18m1eyge2q7s.png"
+     },
+     {
+      "type": "paragraph",
+      "html": "Step 1: Once you find accomodation in the Cura Community, Explore all the documents and then you opt-in into this service."
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/J67uJK3XNNdJM5PNaKGFwJ4vYjY.png?scale-down-to=2048&width=3360&height=2100",
+      "alt": "",
+      "width": 464,
+      "height": 290,
+      "src": "images/projects/cura-collective/J67uJK3XNNdJM5PNaKGFwJ4vYjY.png"
+     },
+     {
+      "type": "paragraph",
+      "html": "Step 2: Once you are into the service, you are given Task by Receiving a ticket On your doorstep and then you meet at the Community to discuss what to do next."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/2z1KetOXZ4ZNI5qgaJkMtXR1ak.png?scale-down-to=2048&width=3360&height=2100",
+      "alt": "",
+      "width": 464,
+      "height": 290,
+      "src": "images/projects/cura-collective/2z1KetOXZ4ZNI5qgaJkMtXR1ak.png"
+     },
+     {
+      "type": "paragraph",
+      "html": "Step 3: Every month you receive progress report on how the community has grown and what places needs improvement."
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/2z1KetOXZ4ZNI5qgaJkMtXR1ak.png?scale-down-to=2048&width=3360&height=2100",
+      "alt": "",
+      "width": 464,
+      "height": 290,
+      "src": "images/projects/cura-collective/2z1KetOXZ4ZNI5qgaJkMtXR1ak.png"
+     },
+     {
+      "type": "paragraph",
+      "html": "TactiQuest is an AR-based app designed to help kids aged 12–16 learn football tactics in a"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Key Learnings"
+  },
+  {
+   "type": "paragraph",
+   "html": "User testing with three participants provided valuable feedback on service flow and usability. Findings emphasized:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Clearly stating all assumptions to avoid misunderstandings",
+    "Gradually easing users into the system with more context and information",
+    "Designing for real-world scenarios to ensure practicality and sustainability"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "The project strengthened skills in research synthesis, mapping, and prototyping, demonstrating the importance of turning complex research into clear, actionable service design. Ultimately, Cura Collective showed how structured engagement can help make communal living more sustainable and socially rewarding."
+  },
+  {
+   "type": "video",
+   "src": "videos/projects/cura-collective/q5Qkx8zQ8A3u8eRzbY6hhYQOqp0.mp4",
+   "autoplay": true,
+   "loop": true,
+   "muted": true,
+   "original": "https://framerusercontent.com/assets/q5Qkx8zQ8A3u8eRzbY6hhYQOqp0.mp4"
+  },
+  {
+   "type": "paragraph",
+   "html": "An excerpt from our testing Session, We tested with Anja who focuses on providing student accomodation in Milan and Bergamo."
+  }
+ ]
+}

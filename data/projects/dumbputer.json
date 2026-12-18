@@ -1,0 +1,333 @@
+{
+ "slug": "dumbputer",
+ "title": "Sahil Islam",
+ "source": "dumbputer.html",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "An exploration of computers that decide to drive you crazy."
+  },
+  {
+   "type": "image",
+   "original": "https://framerusercontent.com/images/XZDtc7fvEUdTlbQ0uw4FggQA2U.jpg?width=2048&height=1152",
+   "alt": "",
+   "width": 959,
+   "height": 539,
+   "src": "images/projects/dumbputer/XZDtc7fvEUdTlbQ0uw4FggQA2U.jpg"
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "heading",
+      "level": 1,
+      "html": "DumbPuter"
+     }
+    ],
+    [
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Role"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Coding, Physical Computing, Physical Prototype"
+        }
+       ],
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Course"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Intro to Programming,"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "1 Week, Nov 2025"
+        }
+       ]
+      ]
+     },
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Tools"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Processing, Arduino"
+        }
+       ],
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Team Mates"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "<a href=\"https://www.linkedin.com/in/hun-han-420954261/\">Hun Han</a>, <a href=\"https://www.linkedin.com/in/juan-ignacio-garro-9315b3199/\">Juan Ignacio Garro</a>"
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "type": "embed",
+   "provider": "vimeo",
+   "src": "https://player.vimeo.com/video/1040784163?autopause=0&app_id=122963"
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "What is Dumbputer?"
+  },
+  {
+   "type": "paragraph",
+   "html": "Dumbputer Was a one-week project in Intro to programming course led by <a href=\"https://www.linkedin.com/in/dennis-paul-b402283/\">Dennis Paul</a> and <a href=\"https://www.linkedin.com/in/jacob-remin/\">jacob Remin</a>. It is an experimental creation that challenges the traditional way we interact with computers—ditching the mouse and keyboard in favor of an intentionally frustrating, unhelpful technological entity. Inspired by the trend of “dumb machines” that reject usefulness as their primary goal, Dumbputer is designed to actively annoy users and prevent them from achieving their tasks. The project blends humor with critique, prompting reflection on the power and autonomy we grant to machines."
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/tI7GcPqDbYvueRKKLxKdZPL1w.jpg?scale-down-to=2048&width=4032&height=3024",
+      "alt": "",
+      "width": 464,
+      "height": 348,
+      "src": "images/projects/dumbputer/tI7GcPqDbYvueRKKLxKdZPL1w.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "We use Arduino Uno to operate our physical element with"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/GnpyhuIv816qhbhRzMLRtdjqs.jpg?scale-down-to=2048&width=3024&height=4032",
+      "alt": "",
+      "width": 463,
+      "height": 618,
+      "src": "images/projects/dumbputer/GnpyhuIv816qhbhRzMLRtdjqs.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "We created a storyboard for our illustration and how it should operate."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Design Principle"
+  },
+  {
+   "type": "paragraph",
+   "html": "The design principle behind Dumbputer was to subvert expectations of technology as efficient, helpful, and user-friendly. Instead, it embraces purposeful inefficiency and user frustration as a way to provoke thought about human–machine relationships. By giving the computer character-like qualities and physical influence over the user’s environment, Dumbputer becomes less of a tool and more of a mischievous presence—blurring the line between machine and personality."
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/R4dt4xUF8f9nvSzwQNVuqSu59dM.jpg?scale-down-to=2048&width=4032&height=3024",
+      "alt": "",
+      "width": 464,
+      "height": 348,
+      "src": "images/projects/dumbputer/R4dt4xUF8f9nvSzwQNVuqSu59dM.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "This is our attempt on the blob detection and how it detects red color."
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/ptoHgOk9W7fliOcnkBsmwJrrT80.gif?scale-down-to=2048&width=2169&height=1288",
+      "alt": "",
+      "width": 464,
+      "height": 275,
+      "src": "images/projects/dumbputer/ptoHgOk9W7fliOcnkBsmwJrrT80.gif"
+     },
+     {
+      "type": "paragraph",
+      "html": "An animation created to showcase the emotions of the dumbputer."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/ezFQHUQJBYEeobg9TEjtJ1s4uMU.jpg?scale-down-to=2048&width=3024&height=4032",
+      "alt": "",
+      "width": 463,
+      "height": 618,
+      "src": "images/projects/dumbputer/ezFQHUQJBYEeobg9TEjtJ1s4uMU.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "Hun, our teammate trying to work with proximity sensor to detect hand movement around Dumbputer."
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/ezFQHUQJBYEeobg9TEjtJ1s4uMU.jpg?scale-down-to=2048&width=3024&height=4032",
+      "alt": "",
+      "width": 463,
+      "height": 618,
+      "src": "images/projects/dumbputer/ezFQHUQJBYEeobg9TEjtJ1s4uMU.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "Hun, our teammate trying to work with proximity sensor to detect hand movement around Dumbputer."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "How it Works?"
+  },
+  {
+   "type": "paragraph",
+   "html": "Dumbputer’s functionality combines object tracking, physical computing, animation, and Arduino integration:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Object Tracking: Using a blob detection algorithm based on Daniel Shiffman’s computer vision code, a Processing sketch tracks a color threshold, following a set object waved in front of the camera—originally designed for eye-tracking the computer’s “character.”"
+   ]
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Physical Computing: Arduino-operated devices interact physically with the user, activating when someone tries to follow the computer’s instructions. This creates a sense that the machine has influence over the material world."
+   ]
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Frame-by-Frame Animation: Hand-drawn animations give Dumbputer a friendly but deceptive personality, making its irritating behavior feel more alive and intentional."
+   ]
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Arduino Integration: All components are housed in a single object—a cube on a fixed stand—that guides Dumbputer’s interactions and mischief."
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/ie4SeHUwsOpgnSoaKD7DR0PxG0Y.jpg?width=2048&height=1152",
+      "alt": "",
+      "width": 464,
+      "height": 261,
+      "src": "images/projects/dumbputer/ie4SeHUwsOpgnSoaKD7DR0PxG0Y.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "TactiQuest is an AR-based app designed to help kids aged 12–16 learn football tactics in a"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/dnfE9GtnLYzL8s6aGS0XpPjGlR0.jpg?width=2048&height=1152",
+      "alt": "",
+      "width": 464,
+      "height": 261,
+      "src": "images/projects/dumbputer/dnfE9GtnLYzL8s6aGS0XpPjGlR0.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "TactiQuest is an AR-based app designed to help kids aged 12–16 learn football tactics in a"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Key Learnings"
+  },
+  {
+   "type": "paragraph",
+   "html": "Through building Dumbputer, the team learned:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "How to integrate Processing-based computer vision with Arduino hardware for synchronized digital–physical interactions.",
+    "The value of animation in creating emotional engagement, even when the interaction is deliberately frustrating.",
+    "That intentional “bad design” can be a powerful tool to challenge user expectations and spark conversation about technological autonomy.",
+    "The importance of cohesive integration—uniting hardware, software, and personality design into a single, convincing artefact."
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/MhEaNW2WbyHnMUWcpMnqz3wG1Cc.jpg?width=2048&height=1152",
+      "alt": "",
+      "width": 464,
+      "height": 261,
+      "src": "images/projects/dumbputer/MhEaNW2WbyHnMUWcpMnqz3wG1Cc.jpg"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/uCJtbjQC68Nrkcd1oElfmaN3YU.jpg?scale-down-to=2048&width=3024&height=4032",
+      "alt": "",
+      "width": 463,
+      "height": 618,
+      "src": "images/projects/dumbputer/uCJtbjQC68Nrkcd1oElfmaN3YU.jpg"
+     }
+    ]
+   ]
+  }
+ ]
+}

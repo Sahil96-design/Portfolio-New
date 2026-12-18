@@ -1,0 +1,1194 @@
+{
+ "slug": "tactiquest",
+ "title": "Sahil Islam",
+ "source": "tactiquest.html",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Creating a system for young football players to enhance their footballing vision."
+  },
+  {
+   "type": "image",
+   "original": "https://framerusercontent.com/images/lQDBWJCJow7drRD2RRy4dZRvw.png?width=1920&height=1080",
+   "alt": "",
+   "width": 960,
+   "height": 540,
+   "src": "images/projects/tactiquest/lQDBWJCJow7drRD2RRy4dZRvw.png"
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "heading",
+      "level": 1,
+      "html": "TactiQuest"
+     }
+    ],
+    [
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Role"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "User Research, Prototyping,"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Augmented Reality, UI Design"
+        }
+       ],
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Course"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Final Project, CIID"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "9 Weeks, May 2025 - July 2025"
+        }
+       ]
+      ]
+     },
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Tools"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Unity 3D, Figma, C#"
+        }
+       ],
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Advisor"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "<a href=\"https://www.linkedin.com/in/charlesgedeon/\">Charlie Gedeon</a>"
+        }
+       ]
+      ]
+     },
+     {
+      "type": "paragraph",
+      "strong": true,
+      "html": "Awards"
+     },
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "UX Design Award 2026, Nominated"
+        }
+       ],
+       [
+        {
+         "type": "svg",
+         "markup": "<svg role=\"presentation\" viewBox=\"0 0 24 24\" width=\"34\" height=\"34\"><defs><svg display=\"block\" role=\"presentation\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" id=\"2867940294\"><path d=\"M 0 9 C 0 4.029 4.029 0 9 0 C 13.971 0 18 4.029 18 9 C 18 13.971 13.971 18 9 18 C 4.029 18 0 13.971 0 9 Z\" fill-opacity=\"var(--1m6trwb, 0)\" fill=\"var(--21h8s6, rgb(0, 0, 0))\" height=\"18px\" id=\"sulnaRSfn\" transform=\"translate(3 3)\" width=\"18px\"></path><path d=\"M 0 9 C 0 4.029 4.029 0 9 0 C 13.971 0 18 4.029 18 9 C 18 13.971 13.971 18 9 18 C 4.029 18 0 13.971 0 9 Z\" fill=\"transparent\" height=\"18px\" id=\"nBXQ7OBYD\" stroke-dasharray=\"\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"var(--pgex8v, 1.5)\" stroke=\"var(--21h8s6, rgb(0, 0, 0))\" transform=\"translate(3 3)\" width=\"18px\"></path><path d=\"M 6 0 L 0 6\" fill=\"transparent\" height=\"6px\" id=\"AoTXRKn1t\" stroke-dasharray=\"\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"var(--pgex8v, 1.5)\" stroke=\"var(--21h8s6, rgb(0, 0, 0))\" transform=\"translate(9 9)\" width=\"6px\"></path><path d=\"M 0 0 L 4.5 0 L 4.5 4.5\" fill=\"transparent\" height=\"4.5px\" id=\"Oz0dXrsk9\" stroke-dasharray=\"\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"var(--pgex8v, 1.5)\" stroke=\"var(--21h8s6, rgb(0, 0, 0))\" transform=\"translate(10.5 9)\" width=\"4.5px\"></path></svg></defs><use href=\"#2867940294\"></use></svg>",
+         "width": 34,
+         "height": 34
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "type": "embed",
+   "provider": "vimeo",
+   "src": "https://player.vimeo.com/video/1101306095?autopause=0&app_id=122963"
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Why football?"
+  },
+  {
+   "type": "paragraph",
+   "html": "You might be wondering what inspired me to pursue this project on football. As you can probably guess, I’m a passionate football fan and a devoted supporter of Tottenham Hotspur Football Club. Football has always been part of my life — my grandfather was a professional player in the 1960s, so the sport runs in my blood."
+  },
+  {
+   "type": "paragraph",
+   "html": "Coming from a country where football is immensely popular but the national team consistently struggles, I’ve often asked myself why the performance doesn’t match the passion. This curiosity motivated me to explore the deeper layers of the game — understanding how football truly works, the journey young players take, and how cultural and environmental factors shape their development into successful athletes."
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/jmsZ9jgzS545jOMHJawsH8Pnv0.png?width=1650&height=2202",
+      "alt": "",
+      "width": 464,
+      "height": 619,
+      "src": "images/projects/tactiquest/jmsZ9jgzS545jOMHJawsH8Pnv0.png"
+     },
+     {
+      "type": "paragraph",
+      "html": "picture of my grandfather as a professional football player in 1960s."
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/bGsnd2UnSOGKt9OwcvpHna6Hww.jpg?scale-down-to=2048&width=4251&height=2950",
+      "alt": "man in red shirt and black shorts playing soccer during daytime",
+      "width": 464,
+      "height": 322,
+      "src": "images/projects/tactiquest/bGsnd2UnSOGKt9OwcvpHna6Hww.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "Indian football academy kids playing football."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "What is Football Tactic?"
+  },
+  {
+   "type": "paragraph",
+   "html": "When I began my initial research, I realized that football is far more than just kicking a ball — it’s a deeply strategic game where every pass, movement, and decision is part of a bigger plan. Beneath the physical play lies a psychological layer — a mind game — that often determines success or failure. This is where tactics come in.<br><br>In essence, football tactics are the blueprint of how a team plays. They represent the coach’s vision — a structured plan that defines how players position themselves, how they move collectively, and how they respond to different situations on the pitch. Tactics guide the team’s rhythm, communication, and overall decision-making.<br><br>Good tactics give players clarity and purpose. They transform individual skill into coordinated teamwork, allowing players to anticipate each other’s actions and make faster, smarter decisions. In modern football, tactics are constantly evolving, influenced by data analysis, player versatility, and the dynamic flow of the game.<br><br>Understanding tactics helped me see football as a complex system of <strong>strategy, communication, and adaptability </strong>— not just a sport, but a thoughtful design of movement and collaboration.<br><br>Tactics is classified  into 5 types:<br><br><br>"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "<strong>Formation</strong>",
+    "<strong>Pressing</strong>",
+    "<strong>Spacing</strong>",
+    "<strong>Marking</strong>",
+    "<strong>Counter Attack</strong>"
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/U8oXGyQ9Hd9l2XFQEDijrZdyUM.png?width=1840&height=1148",
+      "alt": "",
+      "width": 464,
+      "height": 289,
+      "src": "images/projects/tactiquest/U8oXGyQ9Hd9l2XFQEDijrZdyUM.png"
+     },
+     {
+      "type": "paragraph",
+      "html": "<strong>Formation</strong> - Where players stand on the field.<br><br>"
+     }
+    ],
+    [
+     {
+      "type": "video",
+      "src": "videos/projects/tactiquest/UxeR3Dic4nMSKChYCFUBDuy71qs.mp4",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "original": "https://framerusercontent.com/assets/UxeR3Dic4nMSKChYCFUBDuy71qs.mp4"
+     },
+     {
+      "type": "paragraph",
+      "html": "Pressing - When your whole team chases the ball together to win it back fast."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "video",
+      "src": "videos/projects/tactiquest/StiTuFuPvLGKtFsHjFPQXhH3Ys.mp4",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "original": "https://framerusercontent.com/assets/StiTuFuPvLGKtFsHjFPQXhH3Ys.mp4"
+     },
+     {
+      "type": "paragraph",
+      "html": "<strong>Spacing</strong> - Moving away from defenders so your teammates can pass to you."
+     }
+    ],
+    [
+     {
+      "type": "video",
+      "src": "videos/projects/tactiquest/2WDIclBI5GaNrrWSrx4AiStkpgc.mp4",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "original": "https://framerusercontent.com/assets/2WDIclBI5GaNrrWSrx4AiStkpgc.mp4"
+     },
+     {
+      "type": "paragraph",
+      "html": "Marking - Staying close to an opponent so they can’t get the ball easily."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "video",
+   "src": "videos/projects/tactiquest/vLihDUfN5T3JF7tqvkOXrGa22qU.mp4",
+   "autoplay": true,
+   "loop": true,
+   "muted": true,
+   "original": "https://framerusercontent.com/assets/vLihDUfN5T3JF7tqvkOXrGa22qU.mp4"
+  },
+  {
+   "type": "paragraph",
+   "html": "<strong>Counter Attack</strong> - When your team gets the ball and quickly runs toward the other goal before the other team is ready."
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Initial Exploration"
+  },
+  {
+   "type": "paragraph",
+   "html": "I began my exploration by examining the tools currently available in the market that focus on football development. These tools can generally be categorized into two main types:<br><br>"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "<strong>Individual Analysis</strong> – Tools that evaluate a player’s skill level, as well as their physical and mental health.",
+    "<strong>Team-Based Analysis</strong> – Tools that concentrate on teamwork, strategy, and overall tactical performance."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "<br>I also researched the stages of children’s development to understand when and how they start learning tactics. Through this, I realized the crucial role tactical understanding plays at a young age. Developing tactical awareness early offers several key benefits:<br><br><br>"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Builds <strong>game intelligence</strong> and enhances <strong>decision-making</strong> skills",
+    "Improves <strong>communication</strong> with teammates and coaches",
+    "Increases <strong>confidence</strong> by helping players understand what to do in different situations",
+    "Makes the game more <strong>fun</strong> and <strong>engaging</strong>",
+    "Reduces <strong>frustration</strong> when challenges arise",
+    "<strong>Empowers</strong> kids to take initiative and <strong>lead</strong>, rather than just follow"
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/zFhS8JuXH7K1ezUTCzTrue6xr18.png?scale-down-to=2048&width=2399&height=1599",
+      "alt": "",
+      "width": 464,
+      "height": 309,
+      "src": "images/projects/tactiquest/zFhS8JuXH7K1ezUTCzTrue6xr18.png"
+     },
+     {
+      "type": "paragraph",
+      "html": "Exploring the VR game called beYourBest which helps in improving game vision in a VR space."
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/iFqKIIJGmqF2HM18SRM6RX21c.png?width=1726&height=1050",
+      "alt": "",
+      "width": 464,
+      "height": 282,
+      "src": "images/projects/tactiquest/iFqKIIJGmqF2HM18SRM6RX21c.png"
+     },
+     {
+      "type": "paragraph",
+      "html": "Levels of how to become a Professional football players"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Interviews"
+  },
+  {
+   "type": "paragraph",
+   "html": "After exploring and understanding what football tactics are, how the game truly works, and why tactical learning is important for young players—as well as researching existing tools in the market—I felt it was the right time to speak with people who have real-life experience in youth football. I decided to focus on three key groups: parents, coaches, and young players. This led me to the opportunity to talk with some amazing individuals and gain valuable insights from their experiences."
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "image",
+         "original": "https://framerusercontent.com/images/lZV4tf5dbDWDB3FNp4uT9z9pKU.png?width=1600&height=1600",
+         "alt": "",
+         "width": 400,
+         "height": 400,
+         "src": "images/projects/tactiquest/lZV4tf5dbDWDB3FNp4uT9z9pKU.png"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Russ Hullet"
+        },
+        {
+         "type": "paragraph",
+         "html": "UEFA A Pro Licensed Coach"
+        }
+       ],
+       [
+        {
+         "type": "image",
+         "original": "https://framerusercontent.com/images/wihzkRPZpfHcfoLGr18s3DhhAk.jpg?width=960&height=960",
+         "alt": "",
+         "width": 400,
+         "height": 400,
+         "src": "images/projects/tactiquest/wihzkRPZpfHcfoLGr18s3DhhAk.jpg"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Megumi Kozakai"
+        },
+        {
+         "type": "paragraph",
+         "html": "UEFA A Pro Licensed Coach"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "image",
+         "original": "https://framerusercontent.com/images/HQPs56ugoo8Av3hsQXbbz72SY.jpg?scale-down-to=2048&width=4096&height=2731",
+         "alt": "",
+         "width": 222,
+         "height": 147,
+         "src": "images/projects/tactiquest/HQPs56ugoo8Av3hsQXbbz72SY.jpg"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Enrico Merelli"
+        },
+        {
+         "type": "paragraph",
+         "html": "Amateur Coach"
+        }
+       ],
+       [
+        {
+         "type": "image",
+         "original": "https://framerusercontent.com/images/pibmiY9E9PXI5r8j9cNZgXPEiyw.jpg?width=405&height=405",
+         "alt": "",
+         "width": 405,
+         "height": 405,
+         "src": "images/projects/tactiquest/pibmiY9E9PXI5r8j9cNZgXPEiyw.jpg"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Chris Downs"
+        },
+        {
+         "type": "paragraph",
+         "html": "Parent"
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "image",
+         "original": "https://framerusercontent.com/images/hPNuhHn4yoZgqggBJGlVN9ySs.png?width=624&height=619",
+         "alt": "",
+         "width": 222,
+         "height": 220,
+         "src": "images/projects/tactiquest/hPNuhHn4yoZgqggBJGlVN9ySs.png"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Kan Kurihara"
+        },
+        {
+         "type": "paragraph",
+         "html": "Parents"
+        }
+       ],
+       [
+        {
+         "type": "image",
+         "original": "https://framerusercontent.com/images/K8rwL3krzaNb8hCdihCv2kbC8vo.jpg?scale-down-to=2048&width=3024&height=4032",
+         "alt": "",
+         "width": 222,
+         "height": 296,
+         "src": "images/projects/tactiquest/K8rwL3krzaNb8hCdihCv2kbC8vo.jpg"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Cooper Downs"
+        },
+        {
+         "type": "paragraph",
+         "html": "Former Youth Player"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "image",
+         "original": "https://framerusercontent.com/images/n9dRMJotNJzPp8oz5psZq3TETpg.jpg?width=673&height=841",
+         "alt": "",
+         "width": 316,
+         "height": 395,
+         "src": "images/projects/tactiquest/n9dRMJotNJzPp8oz5psZq3TETpg.jpg"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Chokchey Cappai"
+        },
+        {
+         "type": "paragraph",
+         "html": "Former Youth Player"
+        }
+       ],
+       [
+        {
+         "type": "image",
+         "original": "https://framerusercontent.com/images/OIOP934PcHsYYqzU6RGhzj8wmyE.jpg?width=588&height=612",
+         "alt": "",
+         "width": 222,
+         "height": 231,
+         "src": "images/projects/tactiquest/OIOP934PcHsYYqzU6RGhzj8wmyE.jpg"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Graham Marshall"
+        },
+        {
+         "type": "paragraph",
+         "html": "Parent and Amateur Coach"
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Findings and insights"
+  },
+  {
+   "type": "paragraph",
+   "html": "🧠 <strong>Spatial Awareness</strong><br><br>Youth players often find it difficult to understand space, positioning, and timing—especially without clear visual support or interactive examples.<br><br><em>“Some of my teammates weren’t clear about tactics because coaches were not good teachers.”</em><br><br><em>“How do I know that my kid’s club is developing him properly? What do I look for in a club, a coach, etc. If I know that then I can relax and let them do their job while I supplement. If I don't know then I'm always worried about what's happening at the club.”</em><br><br><br>"
+  },
+  {
+   "type": "paragraph",
+   "html": "😰 <strong>Fear of Judgement</strong><br><br>Fear of failure, particularly in front of coaches or teammates, holds them back from experimenting or asking questions, especially when coaches don’t emphasize tactical learning.<br><br><em>“The best young players are the ones who come from the orphanage.”</em><br><br><em>“Coaches knew about football, but they don’t know about education, so they don’t know how to teach.”</em><br><br>“Your potential is limited by the tactics of your coach.”<br><br><br>"
+  },
+  {
+   "type": "paragraph",
+   "html": "👥 <strong>Inclusiveness</strong><br><br>At home, kids rarely talk about tactics with their parents, as they often feel their parents lack football knowledge.<br><br><em>“I rarely talk about tactics or football in general to my parents.”</em><br><br><br>"
+  },
+  {
+   "type": "paragraph",
+   "html": "🧏🏻 <strong>Communication Gap</strong><br><br>Underlying tension between coaches and parents can further limit a child’s ability to build confidence and develop a deeper understanding of the game.<br><br>“Parents can either be great or they can be a pain in the a**.”<br><br>“Coaches knew about football, but they don’t know about education, so they don’t know how to teach.”<br><br><br>"
+  },
+  {
+   "type": "paragraph",
+   "html": "After listening to these insightful conversations and understanding their challenges, two key issues consistently emerged: <strong>communication</strong> and <strong>understanding football tactics.</strong><br><br>While exploring both, I chose not to pursue the communication gap challenge. Coaches were often reluctant to engage with parents, while parents wanted to influence their child’s football development—creating a persistent conflict of interest that seemed difficult to resolve.<br><br>Through a process of elimination, I decided to focus on the second challenge—<strong>helping kids better understand football tactics in a simple and engaging way.</strong>"
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Prototypes"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "html": "Initial prototypes"
+  },
+  {
+   "type": "paragraph",
+   "html": "Initially, my first prototype aimed to explore the parent–child relationship in the context of learning and understanding football tactics at home. To do this, I created a football tactics board game that involved the use of dice and cards.<br><br>But before starting, I asked myself an important question — why a board game? The reasons were:<br><br>"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Playing board games has been shown to improve working memory, attention, and problem-solving skills in children.<a href=\"https://www.sciencedirect.com/science/article/pii/S2211949323000194?utm_source=chatgpt.com\">  </a>",
+    "Emotional Competence: Engaging in board games can enhance emotional understanding and reduce behavioral problems in school-age children.<a href=\"https://www.researchgate.net/publication/382084695_Playing_Board_Games_to_Increase_Emotional_Competenciesin_School-Age_Children_and_Older_People_A_SystematicReview?utm_source=chatgpt.com\">  </a>",
+    "Social Interaction: Board games promote cooperation, turn-taking, and other prosocial behaviors."
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/aqJXTgbMe3yXnbkcge8qO0hYwo.jpg?scale-down-to=2048&width=6000&height=4000",
+      "alt": "",
+      "width": 464,
+      "height": 309,
+      "src": "images/projects/tactiquest/aqJXTgbMe3yXnbkcge8qO0hYwo.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "Board Game with lego piece set and how the board looks"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/sGQH7hYbZ9pQj3cpNzKt4YJas.jpg?scale-down-to=2048&width=6000&height=4000",
+      "alt": "",
+      "width": 464,
+      "height": 309,
+      "src": "images/projects/tactiquest/sGQH7hYbZ9pQj3cpNzKt4YJas.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "Cards to be used in the board game"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "While the idea of a board game initially seemed promising, once I began testing it with participants, several challenges became apparent. Players struggled to understand the game’s concept and rules, and the numerous constraints made the experience less enjoyable.<br><br>This led me to one of the most important insights from this prototype:<br><br><strong>Designing a game is much harder than I expected.</strong><br><br>This realization encouraged me to continue exploring and developing new prototypes."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "html": "Other prototypes"
+  },
+  {
+   "type": "paragraph",
+   "html": "After identifying the main challenges through testing the board games with participants, I began creating a series of simple prototypes, gradually improving them based on user feedback:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "<strong>Paper Prototype:</strong> I started with an A4 sheet representing a football field, using Post-its as buttons and circular tokens as players. This gave me the basic structure for my final prototype.<br>",
+    "<strong>Card Game:</strong> Next, I designed a football-themed card game, similar to Uno, where players learn tactics while playing. This concept inspired the idea of using <strong>hints</strong> in my later prototypes.<br>",
+    "<strong>Magnetic Tokens:</strong> I then created movable magnetic tokens to simulate football movements, which introduced the idea of <strong>animated tactical scenarios</strong> and elevated the interactivity of my prototype.<br>",
+    "<strong>Projection Game:</strong> Combining these ideas, I built an interactive <strong>projection game</strong> using Makey Makey and a Figma prototype. Although it showed potential, I realized that projection doesn’t work well in bright environments—and since football is played outdoors, this setup wasn’t practical.<br>"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Taking all these insights together, I decided to develop my <strong>final prototype in augmented reality (AR)</strong>. This approach allows the tool to be used in open spaces, making it accessible through a mobile phone or tablet."
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/LaAqLlTrX8cGZsFEfYUT248U.jpg?scale-down-to=2048&width=6000&height=4000",
+      "alt": "",
+      "width": 309,
+      "height": 464,
+      "src": "images/projects/tactiquest/LaAqLlTrX8cGZsFEfYUT248U.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "A normal football pitch prototype with player token."
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/C5KJSEasvUVBO7FZmSHHA004vCI.jpg?scale-down-to=2048&width=6000&height=4000",
+      "alt": "",
+      "width": 464,
+      "height": 309,
+      "src": "images/projects/tactiquest/C5KJSEasvUVBO7FZmSHHA004vCI.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "Card game with football attributes to learn the game better."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "video",
+      "src": "videos/projects/tactiquest/dAkaqa1odiKgK5Z42vlvxTcpqE.mp4",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "original": "https://framerusercontent.com/assets/dAkaqa1odiKgK5Z42vlvxTcpqE.mp4"
+     },
+     {
+      "type": "paragraph",
+      "html": "A magnetic board with magnetic token to move the players around."
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/yaQk9rji61qAVYjXaDwcigvgFOk.png?width=1264&height=1079",
+      "alt": "",
+      "width": 464,
+      "height": 396,
+      "src": "images/projects/tactiquest/yaQk9rji61qAVYjXaDwcigvgFOk.png"
+     },
+     {
+      "type": "paragraph",
+      "html": "Projection game using a projector"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/N5Bt33dSBy9SK9oMje5rLaDgzA.jpg?scale-down-to=2048&width=6000&height=4000",
+      "alt": "",
+      "width": 309,
+      "height": 464,
+      "src": "images/projects/tactiquest/N5Bt33dSBy9SK9oMje5rLaDgzA.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "Projector set for the projection game"
+     }
+    ],
+    [
+     {
+      "type": "video",
+      "src": "videos/projects/tactiquest/0GW7VqgwQfWzV9GNZfIwu2DnOw.mp4",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "original": "https://framerusercontent.com/assets/0GW7VqgwQfWzV9GNZfIwu2DnOw.mp4"
+     },
+     {
+      "type": "paragraph",
+      "html": "Gameplay for the projection to be taught by the soccer coaches."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "After exploring all these prototypes, I decided to combine the key elements from each of them into a single, cohesive concept."
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Introducing TactiQuest"
+  },
+  {
+   "type": "paragraph",
+   "html": "TactiQuest is an AR-based app that makes learning football tactics fun and engaging for kids. It allows them to explore and practice tactical concepts interactively—whether at home, in coaching facilities, or anywhere they play."
+  },
+  {
+   "type": "paragraph",
+   "html": "<br>But the main question is why make a tactical game in Augmented Reality, well some of the major reasons were:<br><br>"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "AR transforms flat diagrams into real-world scenarios, they can move around which helps kids grasp tactics better when they can see spatial movement in 3D."
+   ]
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Moving players, responding to scenarios — this creates muscle memory + game sense instead of listening to a coach or watching static videos, kids are actively involved."
+   ]
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "It becomes a shared learning experience, not just a solo one as screen-based interaction lets parents or coaches guide without needing tech expertise."
+   ]
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "It fits into the digital habits of today’s kids as they’re already used to interactive apps, games, and mobile screens."
+   ]
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "What they learn on the screen, they apply on the pitch as kids don’t just memorize positions — they develop anticipation and timing."
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "How to play"
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    "The game begins with a loading screen. Once it’s done, you’ll see three main options:<br>"
+   ]
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "<strong>What is Tactics</strong>"
+   ]
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "<strong>Rules of the Game</strong>",
+    "<strong>Play Game</strong><br>"
+   ]
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    "<strong>Learn the Basics</strong>"
+   ]
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Tap <strong>What is Tactics</strong> to read a short introduction explaining the concept of tactics in football.",
+    "Tap <strong>Rules of the Game</strong> to explore all the basic rules and instructions you need before playing.<br>"
+   ]
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    "<strong>Get Ready to Play</strong><br>After understanding the basics, click <strong>Ready to Play</strong>. You’ll be redirected to a screen where you can choose a <strong>position</strong> to explore."
+   ]
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    "<strong>Choose Your Position</strong><br>Select <strong>Defense</strong> (or any available position). You’ll then see a page with simple instructions. When you’re ready, tap <strong>Ready to Play</strong> again."
+   ]
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    "<strong>Set Up the Game Field</strong><br>You’ll be prompted to find an <strong>A4-size football field page</strong>.<br>Once you scan it, a <strong>3D football field</strong> will appear, and an <strong>animated match scenario</strong> will play out.<br>",
+    "<strong>Analyze and Respond</strong><br>After the animation, a <strong>question</strong> appears based on the scenario.<br>When you’re ready to answer, click <strong>Move Player</strong>.<br>",
+    "<strong>Solve the Challenge</strong><br>Drag and place the player in the correct position on the field."
+   ]
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "If your move is correct — you <strong>win the challenge</strong>."
+   ]
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "If not, you can use the <strong>Hint</strong> button for guidance.<br>"
+   ]
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    "<strong>Complete Your Training</strong><br>Keep solving each challenge to finish your <strong>training session</strong> for the day.<br>Finally, apply what you’ve learned in <strong>real-world football situations</strong>!"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Video demonstration of the game is down below."
+  },
+  {
+   "type": "video",
+   "src": "videos/projects/tactiquest/yZuFRDFwh7VIWzQ8GvQYnCShE.mp4",
+   "autoplay": true,
+   "loop": true,
+   "muted": true,
+   "original": "https://framerusercontent.com/assets/yZuFRDFwh7VIWzQ8GvQYnCShE.mp4"
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Technical components"
+  },
+  {
+   "type": "paragraph",
+   "html": "<strong>TactiQuest</strong> was developed in <strong>Unity</strong>. Since I was not very experienced with the platform, I encountered several technical challenges during the development process.<br><br>"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "I used image detection to recognize a printed football field on A4 sheets, which then generated a 3D football pitch on the screen. Initially, I experimented with plane surface detection by using a table as the medium, but I found it to be unreliable — the football pitch often failed to appear. This led me to adopt image detection as a more stable and consistent solution."
+   ]
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "I created animated prefabs to build engaging and interactive scenarios that participants could solve during the experience."
+   ]
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "I designed the game’s user interface in <strong>Figma</strong> and then implemented it in Unity to ensure smooth navigation and an intuitive walkthrough experience."
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/tqemVTHO5ZrHJkKLYCgnjPkwBE.png?scale-down-to=2048&width=2640&height=2220",
+      "alt": "",
+      "width": 464,
+      "height": 390,
+      "src": "images/projects/tactiquest/tqemVTHO5ZrHJkKLYCgnjPkwBE.png"
+     },
+     {
+      "type": "paragraph",
+      "html": "A4 football field page is scanned and 3D football field is generated."
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/0NHLUyEQUjLxXNnJFaYZ1Ptvslc.jpg?scale-down-to=2048&width=6000&height=4000",
+      "alt": "",
+      "width": 464,
+      "height": 309,
+      "src": "images/projects/tactiquest/0NHLUyEQUjLxXNnJFaYZ1Ptvslc.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "A4 football field page"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/0BBKHx7iJpoVwy0zgKGHBw4lkq8.png?width=1336&height=802",
+      "alt": "",
+      "width": 464,
+      "height": 278,
+      "src": "images/projects/tactiquest/0BBKHx7iJpoVwy0zgKGHBw4lkq8.png"
+     },
+     {
+      "type": "paragraph",
+      "html": "Animated scenario prefab"
+     }
+    ],
+    [
+     {
+      "type": "video",
+      "src": "videos/projects/tactiquest/GgpTakiE6VTifvgS5HwIqU6OvTQ.mp4",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "original": "https://framerusercontent.com/assets/GgpTakiE6VTifvgS5HwIqU6OvTQ.mp4"
+     },
+     {
+      "type": "paragraph",
+      "html": "Animated football scenario is created in unity 3D."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/YKkB0HhgWAhO0tlCgTXv7bSNB0.jpg?scale-down-to=2048&width=6000&height=4000",
+      "alt": "",
+      "width": 464,
+      "height": 309,
+      "src": "images/projects/tactiquest/YKkB0HhgWAhO0tlCgTXv7bSNB0.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "UI Screen created in figma and implemented in unity."
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/3UiyzAbLHxA63tuEv0q5afKbc.jpg?scale-down-to=2048&width=6000&height=4000",
+      "alt": "",
+      "width": 464,
+      "height": 309,
+      "src": "images/projects/tactiquest/3UiyzAbLHxA63tuEv0q5afKbc.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "Scenario popup UI screen."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Testing"
+  },
+  {
+   "type": "paragraph",
+   "html": "I had the opportunity to test my prototype with Alessandro, a youth football player who plays for Atalanta BC’s Under-13 team.<br><br>"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Alessandro quickly grasp the game's mechanics and develop a quick understanding of football tactic through the app with ease."
+   ]
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "After playing, Alessandro became more curious about the game and eagerly asked if there were more levels to explore."
+   ]
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Once he understood the game, he began explaining football tactics to his mother and even started teaching her how to play."
+   ]
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "The mother became concerned that the game might be addictive, as Alessandro was highly engaged and excited while playing."
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/MDJjqo1bt4sYB7Nj6uAUrbj0c4E.jpg?scale-down-to=2048&width=6000&height=4000",
+      "alt": "",
+      "width": 464,
+      "height": 309,
+      "src": "images/projects/tactiquest/MDJjqo1bt4sYB7Nj6uAUrbj0c4E.jpg"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/qpYRcV0i7Om0adjBzCJhSxrbRjk.png?scale-down-to=2048&width=2292&height=2220",
+      "alt": "",
+      "width": 464,
+      "height": 449,
+      "src": "images/projects/tactiquest/qpYRcV0i7Om0adjBzCJhSxrbRjk.png"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/25S0PRtAHo2cVHqOjb9djMDt5Q.png?scale-down-to=2048&width=2640&height=2220",
+      "alt": "",
+      "width": 464,
+      "height": 390,
+      "src": "images/projects/tactiquest/25S0PRtAHo2cVHqOjb9djMDt5Q.png"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/qmI2w6wFH0QCuPvEB0GwmRtXsE.png?scale-down-to=2048&width=2640&height=2220",
+      "alt": "",
+      "width": 464,
+      "height": 390,
+      "src": "images/projects/tactiquest/qmI2w6wFH0QCuPvEB0GwmRtXsE.png"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/DlF8vtINnd650GVpZ0Vts1UrJg.png?scale-down-to=2048&width=2640&height=2220",
+      "alt": "",
+      "width": 464,
+      "height": 390,
+      "src": "images/projects/tactiquest/DlF8vtINnd650GVpZ0Vts1UrJg.png"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/dyoNDGfzcCEdbeub1VuzZudahM.png?scale-down-to=2048&width=2640&height=2220",
+      "alt": "",
+      "width": 464,
+      "height": 390,
+      "src": "images/projects/tactiquest/dyoNDGfzcCEdbeub1VuzZudahM.png"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/9K0jKDG0EXzUBDNQr8bPJnF18M.jpg?scale-down-to=2048&width=6000&height=4000",
+      "alt": "",
+      "width": 464,
+      "height": 309,
+      "src": "images/projects/tactiquest/9K0jKDG0EXzUBDNQr8bPJnF18M.jpg"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/Fdh9EIKzOmHiEtMv4aD4yrpQzk4.jpg?scale-down-to=2048&width=6000&height=4000",
+      "alt": "",
+      "width": 464,
+      "height": 309,
+      "src": "images/projects/tactiquest/Fdh9EIKzOmHiEtMv4aD4yrpQzk4.jpg"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Next Steps"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Discuss with professional coaches and based on that, add more levels and scenarios into the game to make the game more engaging."
+   ]
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "To prevent addiction and support healthy engagement, allowing kids to progress gradually and deeply understand each tactical concept at their own pace."
+   ]
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Make the game accessible to everyone, not just for kids but also for all the football enthusiast who wanted to learn football tactic in a fun engaging way and the coaches who want to teach football tactics in an effective way."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "I would like to end this with a quote from one of my favourite TV show, TED LASSO.<br><br><strong>“Success is not about the wins and losses. It’s about helping these young fellas be the best versions of themselves, on and off the field.”</strong><br><br>This is what inspired me to ground TactiQuest in this meaningful quote."
+  }
+ ]
+}

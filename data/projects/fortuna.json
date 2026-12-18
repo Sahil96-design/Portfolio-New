@@ -1,0 +1,248 @@
+{
+ "slug": "fortuna",
+ "title": "Sahil Islam",
+ "source": "fortuna.html",
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Designing a slot machine where meals are made by luck and printed with love"
+  },
+  {
+   "type": "image",
+   "original": "https://framerusercontent.com/images/PRxIc5zqJFiTjBFa2lNlNJYnkuI.png?scale-down-to=2048&width=3840&height=2160",
+   "alt": "",
+   "width": 959,
+   "height": 539,
+   "src": "images/projects/fortuna/PRxIc5zqJFiTjBFa2lNlNJYnkuI.png"
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "heading",
+      "level": 1,
+      "html": "Fortuna"
+     }
+    ],
+    [
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Role"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Physical Computing, Physical Prototyping, Artificial Intelligence Integration"
+        }
+       ],
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Course"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Tangible User Interface"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "3 Weeks, Jan 2025"
+        }
+       ]
+      ]
+     },
+     {
+      "type": "row",
+      "columns": [
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Tools"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Arduino, Llama, Laser Cutting Machine"
+        }
+       ],
+       [
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "Teammates"
+        },
+        {
+         "type": "paragraph",
+         "strong": true,
+         "html": "<a href=\"https://www.linkedin.com/in/harshita-nagpal/\">Harshita Nagpal</a>, <a href=\"https://www.linkedin.com/in/leon-f-892531249/\">Leon Fan</a>"
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "type": "image",
+   "original": "https://framerusercontent.com/images/UZm52DsamtoqCdEks3DXziM9FE.png?scale-down-to=2048&width=3360&height=2100",
+   "alt": "",
+   "width": 959,
+   "height": 599,
+   "src": "images/projects/fortuna/UZm52DsamtoqCdEks3DXziM9FE.png"
+  },
+  {
+   "type": "embed",
+   "provider": "vimeo",
+   "src": "https://player.vimeo.com/video/1069589137?autopause=0&app_id=122963"
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "What is Fortuna?"
+  },
+  {
+   "type": "paragraph",
+   "html": "Fortuna Was a three- Week Project in Tangible User Interface Design Course Led By <a href=\"https://www.linkedin.com/in/chavarria-jose/\">Jose Chavarría</a>, <a href=\"https://www.linkedin.com/in/massimobanzi/\">Massimo Banzi</a> and <a href=\"https://www.linkedin.com/in/pierdr/\">Pierluigi Dalla rosa</a>. It is a playful, slot-machine-inspired food suggestion system that brings a bit of luck into your kitchen. Instead of choosing what to cook, you spin the machine and let chance decide your ingredients. Once you pull the lever on the right side, the slot wheels shuffle and stop to reveal a set of ingredients. If you like what you see, you can press the “Print Recipe” button to get a cooking suggestion based on those ingredients."
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/Yj7IPJCSnSzrsRzPHv9NCDr5is.gif?width=720&height=480",
+      "alt": "",
+      "width": 463,
+      "height": 309,
+      "src": "images/projects/fortuna/Yj7IPJCSnSzrsRzPHv9NCDr5is.gif"
+     },
+     {
+      "type": "paragraph",
+      "html": "Initial exploration with brushless motors. We put together a simple frame to hang the slot machine rod on and test the rotation."
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/oVT3VPQl3Mz9eY6oCRXZmJrl0n0.gif?width=720&height=480",
+      "alt": "",
+      "width": 463,
+      "height": 309,
+      "src": "images/projects/fortuna/oVT3VPQl3Mz9eY6oCRXZmJrl0n0.gif"
+     },
+     {
+      "type": "paragraph",
+      "html": "We added a handle attached with a rubber band to give it a pull effect to trigger the rotation."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "How it was Made?"
+  },
+  {
+   "type": "paragraph",
+   "html": "We designed Fortuna as a physical installation using Arduino. The machine’s body was crafted from acrylic for a clean, modern look, while a 3D-printed lever added a tactile, arcade-style interaction. To create a warmer and more sustainable feel, we used wooden buttons, and each slot reel was covered with printed images of food ingredients for a more visual and engaging experience. A brushless motor powered the reel spins, and a thermal printer printed out the final recipe. Behind the scenes, a large language model (LLM) received the selected ingredients and instantly generated a personalized recipe. LED strips animated different machine states—spinning, selection, and printing—bringing the whole interaction to life."
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/RUUgohgfkdEToQ6yDrHfdGEUwH4.jpg?scale-down-to=2048&width=4096&height=2731",
+      "alt": "",
+      "width": 464,
+      "height": 309,
+      "src": "images/projects/fortuna/RUUgohgfkdEToQ6yDrHfdGEUwH4.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "Behind the scene of our prototype"
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/oWa8sonR1zEMdmHiUY5DpexV2yE.png?width=1478&height=1053",
+      "alt": "",
+      "width": 464,
+      "height": 330,
+      "src": "images/projects/fortuna/oWa8sonR1zEMdmHiUY5DpexV2yE.png"
+     },
+     {
+      "type": "paragraph",
+      "html": "All the components of our prototype."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 1,
+   "html": "Key Learnings"
+  },
+  {
+   "type": "paragraph",
+   "html": "Building Fortuna taught us how to blend physical computing, AI, and tangible design into one cohesive interactive product. We learned how to bring hardware elements—like motors, printers, and LED strips—together with intelligent software to create real-time, personalized experiences. Using materials like wood, acrylic, and 3D-printed components gave us a deeper understanding of how physical form affects user interaction and perception. Most importantly, this project showed us how playful design and technology can work hand-in-hand to turn everyday choices—like what to eat—into something delightful and surprising."
+  },
+  {
+   "type": "row",
+   "columns": [
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/f1FA5v3LNPXHsuTsRAqDXOFBU.jpg?scale-down-to=2048&width=4096&height=2731",
+      "alt": "",
+      "width": 464,
+      "height": 309,
+      "src": "images/projects/fortuna/f1FA5v3LNPXHsuTsRAqDXOFBU.jpg"
+     },
+     {
+      "type": "paragraph",
+      "html": "We made a final casing using a shiny acrylic to give it an arcade vibe."
+     }
+    ],
+    [
+     {
+      "type": "image",
+      "original": "https://framerusercontent.com/images/yHRQfmq8LnSWch1ETXEtLZT9cg4.png?width=1206&height=1606",
+      "alt": "",
+      "width": 464,
+      "height": 617,
+      "src": "images/projects/fortuna/yHRQfmq8LnSWch1ETXEtLZT9cg4.png"
+     },
+     {
+      "type": "paragraph",
+      "html": "We tested out a tiny adafruit receipt printer separately and connected it to an arduino with serial commincation and a script which used chatgpt's API to produce a unique recipe with any ingredients being the input."
+     }
+    ]
+   ]
+  },
+  {
+   "type": "video",
+   "src": "videos/projects/fortuna/fhNEEXBGXsBeHDi8ow1I9KcytU.mp4",
+   "autoplay": true,
+   "loop": true,
+   "muted": true,
+   "original": "https://framerusercontent.com/assets/fhNEEXBGXsBeHDi8ow1I9KcytU.mp4"
+  },
+  {
+   "type": "paragraph",
+   "html": "A real-life simulation of our product <em>Fortuna</em>: you pull the lever, the ingredients spin, and if you like the combination, you press <em>Print Recipe</em>. The recipe LLM then generates a suitable recipe from the ingredients and prints it instantly on a mini thermal receipt printer."
+  }
+ ]
+}
