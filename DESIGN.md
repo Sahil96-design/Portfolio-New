@@ -109,7 +109,7 @@ Self-hosted in `fonts/`, declared in `css/fonts.css`.
 | Primary button | `.btn` | Ink pill, 52px tall, lifts 2px on hover |
 | Small button | `.btn.btn-small` | 40px, used in header |
 | Accent button | `.btn.btn-accent` | Main CTA only (one per view) |
-| Brand mark | `.brand-mark` | Sahil's "SI" monogram from the original site: Fondamento "S" (accent) and "I" (ink, set 19px right and 7px lower), drawn as inline SVG paths, 32px tall; on dark: `--accent-on-dark` and sand. It is a drawing, not text, so it doesn't break the "no third font" rule; no Fondamento font file is loaded *(updated, by request: replaces the black "SI" box)* |
+| Brand mark | `.brand-mark` | Sahil's "SI" monogram from the original site: Fondamento "S" (accent) and "I" (ink, set 19px right and 7px lower), drawn as inline SVG paths, 32px tall; on dark: `--accent-on-dark` and sand. It is a drawing, not text, so it doesn't break the "no third font" rule; no Fondamento font file is loaded *(updated, by request: replaces the black "SI" box)*. The browser tab icon is the same monogram on a sand tile with 14px rounded corners (`favicon.svg`, with `favicon-32.png` as a fallback and a square-cornered `apple-touch-icon.png` for phone home screens) *(added, by request)* |
 | Label / eyebrow | `.label` | Uppercase 13px muted, above every section title (not the hero, which opens straight on "Hello, I’m Sahil." *(updated, by request: the "Portfolio — 2026" eyebrow was removed)*) |
 | Tags | `ul.tags > li` | Outline pills, 12.5px |
 | Pills (toolkit) | `ul.pills > li` | Sand fill + hairline |
