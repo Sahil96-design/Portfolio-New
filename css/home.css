@@ -437,6 +437,14 @@ h1, h2, h3, p, figure { margin: 0; }
 .ex-media { overflow: hidden; border-radius: 16px; aspect-ratio: 4 / 3; background: var(--ink-2); margin-bottom: 8px; }
 .ex-media img { width: 100%; height: 100%; object-fit: cover; scale: 1; transition: scale 1s var(--ease); }
 .ex-card:hover .ex-media img, .ex-card:focus-visible .ex-media img { scale: 1.06; }
+/* Award sticker on a thumbnail (by request): the official UX Design Awards "nominated 2026" badge, as given. */
+.ex-media { position: relative; }
+.ex-media .ex-sticker {
+  position: absolute; top: 0; right: 0; z-index: 1; /* flush in the corner, like a tag (by request) */
+  width: 76px; height: auto; aspect-ratio: 240 / 366; object-fit: contain; scale: 1;
+  border-radius: 0 0 0 10px; box-shadow: -6px 6px 18px -10px rgba(0,0,0,.6);
+}
+.ex-card:hover .ex-media .ex-sticker, .ex-card:focus-visible .ex-media .ex-sticker { scale: 1; }
 .ex-card h3 { font-family: var(--font-display); font-weight: 600; font-size: 26px; letter-spacing: -.01em; }
 .ex-card p { color: var(--ink-2); font-size: 16px; }
 .ex-card .tags { margin-top: 6px; }

@@ -101,6 +101,7 @@ Self-hosted in `fonts/`, declared in `css/fonts.css`.
 - Content sits in `.container` (max 1320px, centred, side padding `--pad`).
 - Dark sections (touch strip, Explorations, footer) open with a rounded top edge: `border-radius: var(--radius) var(--radius) 0 0`.
 - The "Work with me" call to action sits after all the projects (after Explorations, before About). It has the standard section padding, since Explorations above it is a dark section *(added, by request)*. On the dark Explorations section, labels are sand at 60%, card text sand at 75%, tag pills have a white 18% border, and image placeholders use `--ink-2`.
+- **Award sticker** *(added, by request)*: the official UX Design Awards "nominated 2026" badge, as supplied (dark version, `images/awards/ux-design-awards-nominated-2026.png`, 240×366), never redrawn or recoloured. It sits flush in the thumbnail's top-right corner like a tag (no gap; the thumbnail's own rounded corner clips it), 76px wide, only its bottom-left corner rounded (10px), soft drop shadow *(updated, by request)*. It's decorative (`alt=""`, `aria-hidden`); the same fact stays in the card's tags for screen readers. Used on TactiQuest.
 - Shadows are soft and low: `0 10–16px 24–30px -12 to -18px rgba(23,23,26,.25–.5)`. No hard drop shadows.
 
 ---
