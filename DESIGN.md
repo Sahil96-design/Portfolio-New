@@ -25,7 +25,7 @@ Defined in `:root` in `css/home.css`. Always use the variable, never a raw hex.
 | `--sand-2` | `#ECE3D3` | Alternate section background (About), image placeholders |
 | `--sand-3` | `#E2D6C2` | Subtle fills, skeleton lines, borders on sand-2 |
 | `--mat` | `#FFF8EA` | Case-study image mat only (the original site’s page cream) *(added, by request)* |
-| `--ink` | `#17171A` | Body text, dark sections (touch strip, manifesto, footer), primary buttons |
+| `--ink` | `#17171A` | Body text, dark sections (touch strip, manifesto, Explorations *(added, by request)*, footer), primary buttons |
 | `--ink-2` | `#26262B` | Secondary body text on sand |
 | `--muted` | `#6B6760` | Labels, captions, meta text |
 | `--line` | `rgba(23,23,26,.14)` | Hairlines, pill borders, dividers |
@@ -64,7 +64,7 @@ Self-hosted in `fonts/`, declared in `css/fonts.css`.
 | Big number ("4+ years.") | 208px at 1024, 232px at 1280, 260px at 1440, 300px at 1920 and up (linear between); below 1024 `clamp(56px, 20.3125vw, 208px)` *(updated, by request)* | Display 600 | .85 | -.05em |
 | Section title | `clamp(40px, 6vw, 88px)`, max-width 16ch | Display 600 | .98 | -.02em |
 | About headline | `clamp(36px, 4.8vw, 72px)`, max-width 22ch *(added, by request)* | Display 600 | .98 | -.02em |
-| Large lead (intro) | `clamp(22px, 2.5vw, 36px)`, max-width 34ch *(updated: smaller, by request)* | Display 500 | 1.3 | -.01em |
+| Large lead (intro) | `clamp(24px, calc(2.5vw + 2px), 38px)`, max-width 34ch *(updated: smaller, then body font, then 2px larger, by request)* | Text 400 | 1.35 | -.01em |
 | Card title | `clamp(30px, 3vw, 44px)` (work) / 26px (explore) | Display 600 | 1.05 | -.02em |
 | Column title | 22px | Display 500 | — | -.01em |
 | Body large | 18px | Text 400 | 1.55 | — |
@@ -97,7 +97,8 @@ Self-hosted in `fonts/`, declared in `css/fonts.css`.
 - Section vertical padding: `clamp(100px, 16vh, 180px)`.
 - Gaps follow an 8px rhythm: 8 · 12 · 16 · 20 · 24 · 28 · 32 · 40 · 48 · 72.
 - Content sits in `.container` (max 1320px, centred, side padding `--pad`).
-- Dark sections (touch strip, footer) open with a rounded top edge: `border-radius: var(--radius) var(--radius) 0 0`.
+- Dark sections (touch strip, Explorations, footer) open with a rounded top edge: `border-radius: var(--radius) var(--radius) 0 0`.
+- The "Work with me" call to action sits after all the projects (after Explorations, before About). It has the standard section padding, since Explorations above it is a dark section *(added, by request)*. On the dark Explorations section, labels are sand at 60%, card text sand at 75%, tag pills have a white 18% border, and image placeholders use `--ink-2`.
 - Shadows are soft and low: `0 10–16px 24–30px -12 to -18px rgba(23,23,26,.25–.5)`. No hard drop shadows.
 
 ---
@@ -109,7 +110,7 @@ Self-hosted in `fonts/`, declared in `css/fonts.css`.
 | Primary button | `.btn` | Ink pill, 52px tall, lifts 2px on hover |
 | Small button | `.btn.btn-small` | 40px, used in header |
 | Accent button | `.btn.btn-accent` | Main CTA only (one per view) |
-| Brand mark | `.brand-mark` | Sahil's "SI" monogram from the original site: Fondamento "S" (accent) and "I" (ink, set 19px right and 7px lower), drawn as inline SVG paths, 32px tall; on dark: `--accent-on-dark` and sand. It is a drawing, not text, so it doesn't break the "no third font" rule; no Fondamento font file is loaded *(updated, by request: replaces the black "SI" box)*. The browser tab icon is the same monogram on a sand tile with 14px rounded corners (`favicon.svg`, with `favicon-32.png` as a fallback and a square-cornered `apple-touch-icon.png` for phone home screens) *(added, by request)* |
+| Brand mark | `.brand-mark` | "SI" in Display 600, 16px, sand on a 40px `--ink` square with 11px corners; on dark sections the square turns sand with ink letters; tilts -8deg on hover. The browser tab icon is the same "SI" box, inline in `index.html` *(restored, by request: the Fondamento monogram and its tab icon files were removed)* |
 | Label / eyebrow | `.label` | Uppercase 13px muted, above every section title (not the hero, which opens straight on "Hello, I’m Sahil." *(updated, by request: the "Portfolio — 2026" eyebrow was removed)*) |
 | Tags | `ul.tags > li` | Outline pills, 12.5px |
 | Pills (toolkit) | `ul.pills > li` | Sand fill + hairline |
@@ -118,7 +119,7 @@ Self-hosted in `fonts/`, declared in `css/fonts.css`.
 | Work card | `article.work-card` | 3:2 media, radius 20, image scale 1.06 on hover, "View case study →" |
 | Explore card | `a.ex-card` | 4:3 media, radius 16 |
 | Timeline row | `ol.timeline > li` | 2-col grid (when / role + where), hairlines |
-| Status pill | `.status-pill` | Pulsing green dot |
+| Status pill | `.status-pill` | Pulsing green dot, no outline *(updated, by request)* |
 | Custom cursor | `.cursor` | Desktop fine-pointer only; grows to "View" over `[data-cursor="view"]` |
 
 New components should be built from these tokens and match their radius, border and shadow language.
@@ -230,7 +231,7 @@ Projects open inside the homepage, not on a separate page.
 
 ## 12. Don'ts
 
-- Don't add a second accent colour, a third font, or new shadow styles. (The brand mark's Fondamento letters are paths, not a font.)
+- Don't add a second accent colour, a third font, or new shadow styles.
 - Don't animate layout properties (width, height, top, left) on scroll.
 - Don't pin sections on mobile.
 - Don't change project page content or images.

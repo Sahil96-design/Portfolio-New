@@ -89,7 +89,7 @@
   function initHeader() {
     const header = $('[data-header]');
     if (!header) return;
-    const darkSections = $$('.touch, .manifesto, .footer');
+    const darkSections = $$('.touch, .manifesto, .explore, .footer');
     let lastY = window.scrollY;
     let ticking = false;
 
@@ -1068,7 +1068,7 @@
     document.documentElement.classList.add('has-cursor');
     const xTo = gsap.quickTo(el, 'x', { duration: 0.35, ease: 'power3' });
     const yTo = gsap.quickTo(el, 'y', { duration: 0.35, ease: 'power3' });
-    const darks = $$('.touch, .manifesto, .footer');
+    const darks = $$('.touch, .manifesto, .explore, .footer');
     let shown = false;
     window.addEventListener('pointermove', (e) => {
       if (!shown) { gsap.set(el, { x: e.clientX, y: e.clientY }); shown = true; }

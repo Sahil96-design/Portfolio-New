@@ -5,7 +5,6 @@
   `cura-collective.html`, `lume.html`, `keywe.html`, `fortuna.html`, `dumbputer.html` — case studies,
   mirrored from Framer. **Don't edit these.**
 - `aboutme.html` — redirects to `index.html#about` (About now lives on the homepage).
-- `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` — the browser tab / home-screen icon (the SI monogram).
 - `.nojekyll` — tells GitHub Pages to publish the files as they are (no Jekyll build).
 - `index.old.html`, `aboutme.old.html` — backups of the previous Framer pages.
 - `DESIGN.md` — the design rules the homepage follows (tokens, type, motion, mobile, overlay).
