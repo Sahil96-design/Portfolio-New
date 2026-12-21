@@ -795,6 +795,28 @@ html.pj-open, html.pj-open body { overflow: hidden; }
 }
 
 /* ==========================================================================
+   Full-screen sections + gentle stop (by request)
+   Every section is at least one screen tall, content centred. Taller sections
+   just grow. Desktop with Lenis settles in JS (initSectionSnap); phones and
+   reduced motion use native proximity snapping.
+   ========================================================================== */
+.years, .cta, .explore, .about, .life, .work, .statement {
+  min-height: 100vh; min-height: 100svh;
+}
+/* The "Get in touch" strip keeps its own slim height and shares one screen with the intro below it
+   (by request): the intro fills what the strip leaves (--touch-h is measured in JS). */
+.intro { min-height: calc(100vh - var(--touch-h, 0px)); min-height: calc(100svh - var(--touch-h, 0px)); }
+.intro, .years, .cta, .explore, .about, .life { display: grid; grid-template-columns: minmax(0, 1fr); align-content: center; }
+.footer { min-height: 100vh; min-height: 100svh; display: grid; grid-template-columns: minmax(0, 1fr); }
+.footer > .container { display: flex; flex-direction: column; }
+.footer .copy-email-big { align-self: flex-start; margin-bottom: auto; } /* the bottom bar sits at the screen's foot */
+html:not(.lenis) { scroll-snap-type: y proximity; }
+.hero, .touch, .systems, .years, .statement, .work, .explore, .cta, .about, .life, .footer { scroll-snap-align: start; }
+@media (max-width: 767px), (max-height: 500px) and (pointer: coarse) {
+  .work { display: grid; grid-template-columns: minmax(0, 1fr); align-content: center; }
+}
+
+/* ==========================================================================
    Reduced motion: everything static and visible
    ========================================================================== */
 @media (prefers-reduced-motion: reduce) {

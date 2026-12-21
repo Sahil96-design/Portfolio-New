@@ -678,6 +678,44 @@
     });
   }
 
+  // Gentle stop (by request): when scrolling stops near the start of a section, settle exactly on it.
+  // Desktop only (Lenis); phones and reduced motion use CSS proximity snapping. Created after every pin,
+  // so each start already counts the pinned scroll distance above it.
+  const SNAP_SECTIONS = '.hero, .touch, .systems, .years, .statement, .work, .explore, .cta, .about, .life, .footer';
+  // The touch strip and the intro share one screen: the intro's min-height subtracts the strip's height.
+  function initTouchHeight() {
+    const strip = $('.touch');
+    if (!strip) return;
+    const set = () => document.documentElement.style.setProperty('--touch-h', `${strip.offsetHeight}px`);
+    set();
+    if ('ResizeObserver' in window) new ResizeObserver(set).observe(strip);
+  }
+
+  function initSectionSnap(mm) {
+    mm.add(DESKTOP, () => {
+      if (!lenis) return undefined;
+      const points = $$(SNAP_SECTIONS).map((el) => ScrollTrigger.create({ trigger: el, start: 'top top' }));
+      let timer = 0;
+      const settle = () => {
+        timer = 0;
+        if (!lenis || lenis.isStopped || document.documentElement.classList.contains('pj-open')) return;
+        const y = lenis.scroll;
+        // The hero is pinned without spacing, so its trigger start is off: the page top stands in for it.
+        let best = 0;
+        points.forEach((p) => { if (Math.abs(p.start - y) < Math.abs(best - y)) best = p.start; });
+        const d = Math.abs(best - y);
+        if (d > 2 && d < window.innerHeight * 0.35) lenis.scrollTo(best, { duration: 0.8 });
+      };
+      // Lenis eases out with tiny steps for a long while: only real movement pushes the settle back.
+      const onScroll = () => {
+        if (timer && Math.abs(lenis.velocity) < 1.5) return;
+        clearTimeout(timer); timer = setTimeout(settle, 160);
+      };
+      lenis.on('scroll', onScroll);
+      return () => { clearTimeout(timer); points.forEach((p) => p.kill()); if (lenis) lenis.off('scroll', onScroll); };
+    });
+  }
+
   // Masked line reveal for [data-split] headings (one-shot on every screen size).
   function initSplitReveals(root) {
     $$('[data-split]', root).forEach((el) => {
@@ -781,7 +819,7 @@
       mm.add(DESKTOP, () => {
         gsap.fromTo(split.words, { opacity: 0.2 }, {
           opacity: 1, ease: 'none', stagger: 0.1,
-          scrollTrigger: { trigger: el, start: 'top 80%', end: 'bottom 45%', scrub: true },
+          scrollTrigger: { trigger: el, start: 'top 80%', end: 'center 60%', scrub: true },
         });
       });
       mm.add(MOBILE, () => {
@@ -1103,6 +1141,7 @@
     initHeader();
     initAnchors();
     initChipDrag();
+    initTouchHeight();
 
     if (!motion) {
       // Static mode: no Lenis, no pins, no scrubs, no loops. Show the final hero greeting.
@@ -1136,6 +1175,7 @@
     initReveals('.life');
     initLife(mm);
     initReveals('.footer');
+    initSectionSnap(mm);
     initCursor();
     refreshOnImageLoad();
 
